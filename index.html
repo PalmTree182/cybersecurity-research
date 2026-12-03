@@ -1,0 +1,1204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Cybersecurity | AI defense and post-quantum migration</title>
+<meta name="description" content="A research brief on security vendors, customer spending and valuation, with public filings and interactive scenarios.">
+<style>
+body{background:#f3f6f8;margin:0;padding:clamp(14px,4vw,48px);color:#122f47;font-family:system-ui,sans-serif}
+main{max-width:1160px;margin:auto}li{margin:.65em 0}
+.cy-book .cy-kicker{font-weight:650;letter-spacing:.05em;color:#116d62}
+.cy-book .cy-tabs{margin-bottom:22px}
+.cy-book .cy-lead p:last-child{margin-bottom:0}
+.cy-book .cy-panel summary{line-height:1.55}
+footer{max-width:1160px;margin:30px auto;color:#526278;font-size:14px;line-height:1.6}
+@media(max-width:640px){body .cy-book .cy-tabs{gap:2px 14px}body .cy-book .cy-panel{padding:14px}body .cy-book .cy-scroll{max-width:100%}body .cy-book .cy-controls input{font-size:16px}}
+</style>
+</head><body>
+<main id="study" tabindex="-1"></main>
+<noscript>Enable JavaScript to view the interactive research.</noscript>
+<footer>Research snapshot · December 3, 2026. Financial statements and issuer announcements are linked throughout. Competitive judgments, modeled returns and probabilities are estimates. Changes last until reload.</footer>
+<script>
+const cyberResearch = (() => {
+  const profiles = [
+    {
+        "ticker": "PANW",
+        "name": "Palo Alto Networks",
+        "financial": "July FY26 sales were $11.480B, 80.1% subscriptions and support. In the October 2026 quarter, Network & AI Security earned $2.282B of revenue, Cortex $647M, Idira $353M and corporate/other $163M. The $3.445B total includes acquired businesses. Two distributors each represented 15% of FY26 revenue. Every end customer was at or below 10%.",
+        "legacy": "Enterprise network teams buy physical and software firewalls, threat subscriptions and Prisma Access. Cortex serves security operations. Unit 42 sells incident services. CyberArk brought privileged access into Idira.",
+        "ai": "A customer facing faster impersonation and automated abuse can coordinate network policy, privileged identity and incident response. Prisma AIRS extends the sale to the customer’s own AI applications. The combined Network & AI category includes traditional firewalls.",
+        "pq": "Direct exposure through network encryption inventory and migration planning. CyberArk’s machine identity tools add certificate lifecycle exposure. The return depends on paid governance and renewals beyond the initial upgrade.",
+        "customer": "Energy services group SLB used hardware and software firewalls, Prisma Access, Cortex XSIAM and Unit 42 together, according to the December 2024 case study.",
+        "moat": "Best breadth among the specialists. A lab can supply analysis, but displacing multiple approved network, identity and response systems requires several buying teams to migrate together.",
+        "risk": "Bundling concessions can mask weak standalone demand. Acquisitions inflate headline growth and create integration and dilution risk. Microsoft can sell a competing bundle.",
+        "watch": "Track organic recurring growth, Idira cross-sales and cash flow per diluted share. Reassess if bundled renewals require persistent discounts.",
+        "sources": [
+            [
+                "Form 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm"
+            ],
+            [
+                "Form 10-Q",
+                "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm"
+            ],
+            [
+                "SLB deployment",
+                "https://www.paloaltonetworks.com/customers/schlumberger-limited-optimizes-cybersecurity-with-palo-alto-networks"
+            ],
+            [
+                "Prisma AIRS",
+                "https://www.paloaltonetworks.com/blog/ai-security/introducing-prisma-airs-ai-supply-chain-security/"
+            ],
+            [
+                "Quantum migration",
+                "https://www.paloaltonetworks.com/resources/techbriefs/get-quantum-ready-post-quantum-cryptography-migration"
+            ]
+        ]
+    },
+    {
+        "ticker": "CRWD",
+        "name": "CrowdStrike",
+        "financial": "January FY26 revenue was $4.812B. Subscriptions supplied 95%, with professional services making up the balance. October 2026 quarterly revenue reached $1.583B, up 28% year over year, also 95% subscription. No channel partner or direct buyer reached 10% of FY26 revenue.",
+        "legacy": "Falcon began in endpoint protection. Customers can add identity, cloud workload protection, log analytics and managed detection. Incident engagements can lead to broader subscriptions.",
+        "ai": "Falcon AIDR covers AI interactions. Endpoint and identity data give defenders context when automated impersonation leads to suspicious account activity. The OpenAI partnership illustrates how a lab can distribute a specialist while competing for the analyst interface.",
+        "pq": "Indirect. Device visibility may help migration oversight. Assign little standalone value to quantum readiness until paid inventory or remediation demand is disclosed.",
+        "customer": "Boubyan Bank reported replacing three legacy tools with Falcon for endpoint protection. The OpenAI announcement describes a technology partnership.",
+        "moat": "Strong specialist in endpoint response. A model can summarize an incident cheaply. Fleet-wide deployment, historical device telemetry and delegated response authority take longer to replace.",
+        "risk": "Microsoft can bundle Defender. The July 2024 outage illustrates the liability of broad deployment. Equity compensation and a high entry multiple can absorb operating gains.",
+        "watch": "Follow net new annual recurring revenue, multi-module adoption, retention after concessions expire and dilution. Falling module expansion would weaken the cross-sale thesis.",
+        "sources": [
+            [
+                "Form 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm"
+            ],
+            [
+                "Form 10-Q",
+                "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm"
+            ],
+            [
+                "Boubyan Bank",
+                "https://www.crowdstrike.com/en-us/resources/customer-stories/boubyan-bank/"
+            ],
+            [
+                "Falcon AIDR",
+                "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-announces-general-availability-falcon-ai-detection/"
+            ],
+            [
+                "OpenAI partnership",
+                "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-and-openai-expand-partnership-secure-agentic-era"
+            ]
+        ]
+    },
+    {
+        "ticker": "FTNT",
+        "name": "Fortinet",
+        "financial": "December 2025 sales totaled $6.800B, including about $4.58B in services. September 2026 quarterly sales reached $2.078B. Products contributed $765M, up 37% year over year, and services $1.313B, up 13%. Hardware demand drove much of the acceleration.",
+        "legacy": "FortiGate appliances combine firewalls and branch networking. FortiGuard subscriptions and FortiCare support monetize the installed base. FortiWeb and FortiDDoS address web application and availability risks. Industrial and campus customers also buy network controls.",
+        "ai": "FortiAI combines analyst assistance, detection and governance of enterprise AI use. Distributed customers can add protection against automated abuse through existing network contracts. Price pressure is likeliest in the assistant.",
+        "pq": "Direct upgrade exposure. Fortinet documents post-quantum support in FortiOS. Capacity-sensitive customers may refresh appliances, while software upgrades could cover other deployments at little incremental charge.",
+        "customer": "Checkers Drive-In Restaurants standardized its distributed restaurant network on FortiGate Secure SD-WAN, according to the vendor case study.",
+        "moat": "Low direct lab substitution. Custom silicon, physical distribution, branch installations and support contracts are costly to reproduce. The recurring service sale matters more than any individual model.",
+        "risk": "A hardware refresh can pull demand forward. Cloud-delivered access can reduce appliance demand. Inventory and service growth can diverge for several quarters.",
+        "watch": "Test whether product growth leads to faster security subscriptions and stable service margins after the refresh cycle.",
+        "sources": [
+            [
+                "Form 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm"
+            ],
+            [
+                "Form 10-Q",
+                "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm"
+            ],
+            [
+                "Checkers deployment",
+                "https://www.fortinet.com/uk/customers/checkers"
+            ],
+            [
+                "FortiOS quantum support",
+                "https://www.fortinet.com/resources/hubs/quantum-security"
+            ],
+            [
+                "Q3 presentation",
+                "https://investor.fortinet.com/static-files/0b752936-106e-4177-8a6e-c4ed0f4d4e52#page=11"
+            ]
+        ]
+    },
+    {
+        "ticker": "ZS",
+        "name": "Zscaler",
+        "financial": "July FY26 revenue was $3.353B, up 25%. October 2026 quarterly revenue was $949M, up 20%. Existing customers contributed $119.7M of the $161.2M increase. New customers contributed $41.5M. The company sells subscriptions across the platform.",
+        "legacy": "Internet Access secures web and software-as-a-service traffic. Private Access replaces remote-access VPNs. Data protection, digital experience monitoring and Red Canary managed response expand the contract.",
+        "ai": "The same access policies can cover employees and automated agents across applications. Customers can restrict sensitive data use and contain the reach of compromised accounts. Fewer human seats could offset new agent fees.",
+        "pq": "Direct migration exposure where traffic passes through the exchange. Zscaler advocates cryptographic discovery and flexibility as standards evolve. Compatibility can defend renewals even when customers pay no separate fee.",
+        "customer": "United Airlines described protecting access for 80,000 employees and more than 2,000 private applications while retiring six point products.",
+        "moat": "Migrating traffic policy across a large workforce takes coordination. A lab lacks that position by default. A cloud or network incumbent with its own access service is a stronger substitute.",
+        "risk": "Palo Alto, Microsoft and edge providers can bundle secure access. Higher infrastructure spending and lower per-user pricing can compress cash margins.",
+        "watch": "Track expansion from existing customers, acquisition-adjusted growth and infrastructure spending per dollar of sales. Look for paid machine access to offset seat pressure.",
+        "sources": [
+            [
+                "Form 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm"
+            ],
+            [
+                "Form 10-Q",
+                "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm"
+            ],
+            [
+                "United Airlines",
+                "https://www.zscaler.com/customers/united-airlines"
+            ],
+            [
+                "AI agent products",
+                "https://www.zscaler.com/press/zscaler-unveils-new-product-innovations-secure-agentic-ai"
+            ],
+            [
+                "Cryptographic agility",
+                "https://www.zscaler.com/blogs/product-insights/staying-course-post-quantum-cryptography-why-cryptographic-agility-matters"
+            ]
+        ]
+    },
+    {
+        "ticker": "OKTA",
+        "name": "Okta",
+        "financial": "January FY26 revenue totaled $2.919B, roughly 98% subscriptions. October 2026 quarterly revenue reached $834M, up 12%, including $819M of subscriptions and $15M of professional services and other revenue. Workforce and Auth0 address different buyers within this total.",
+        "legacy": "IT teams buy workforce sign-on, multifactor authentication, provisioning and governance. Developers use Auth0 to manage access for their own customers. Privileged access extends coverage to sensitive roles.",
+        "ai": "AI-assisted impersonation raises the value of stronger identity checks. Okta markets discovery and governance of software agents. The investment question is whether organizations pay per agent or include them in existing contracts.",
+        "pq": "Indirect transition exposure. Identity providers must keep authentication and signing interoperable as customers migrate. Assume maintenance and retention benefits until separate paid demand emerges.",
+        "customer": "FedEx integrated more than 250 applications into Okta Workforce Identity for 340,000 team members in the published deployment.",
+        "moat": "Cross-platform neutrality and existing application connections give Okta a role across rival clouds. A model lab may control its own agents while relying on enterprise identity for permissions elsewhere.",
+        "risk": "Entra bundles workforce access and developer platforms can absorb basic authentication. Trust failures are costly for a central identity provider. Machine identities may carry much lower unit prices than employees.",
+        "watch": "Check large-customer additions, net retention and current contracted backlog. Seek evidence of separately paid agent governance before increasing growth assumptions.",
+        "sources": [
+            [
+                "Form 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000020/okta-20260131.htm"
+            ],
+            [
+                "Form 10-Q",
+                "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm"
+            ],
+            [
+                "FedEx deployment",
+                "https://www.okta.com/customers/fedex/"
+            ],
+            [
+                "AI agent controls",
+                "https://www.okta.com/newsroom/press-releases/okta-secures-the-agentic-enterprise-with-new-tools-for-discovering-and-mitigating-shadow-ai-risks/"
+            ],
+            [
+                "Identity and quantum",
+                "https://www.okta.com/ko-kr/blog/product-innovation/quantum-computing-identity-security-risks/"
+            ]
+        ]
+    },
+    {
+        "ticker": "NET",
+        "name": "Cloudflare",
+        "financial": "FY2025 revenue grew 30% to $2.168B across the network. At December, 4,298 customers exceeded $100K in annualized revenue. Q3 2026 sales rose 39% to $782.5M, with a 10% free cash flow margin. Security shares infrastructure with delivery and developer computing.",
+        "legacy": "Content delivery, DNS, distributed denial-of-service (DDoS) protection, web application firewall, bot controls and employee access. Workers adds computing on the same network.",
+        "ai": "Merchants need to distinguish legitimate buyers and agents from abusive automation. Publishers can set crawler policies through AI Crawl Control, including on beehiiv. The commercial test is paid usage per domain.",
+        "pq": "Direct migration exposure. In July 2026 Cloudflare announced post-quantum authentication support on selected connections to customers’ origin servers. Broad distribution can improve retention even if upgrades carry no surcharge.",
+        "customer": "Shopify deployed Cloudflare’s firewall, bot management, Gateway and DDoS protection for merchant storefronts. The beehiiv integration adds publisher distribution.",
+        "moat": "Independent sites delegate traffic decisions to a global network. A lab can classify requests, but needs site owners’ permission and network capacity to apply those decisions across competing models.",
+        "risk": "Cloud bundles, free protection and expensive network expansion could let traffic grow much faster than owner earnings.",
+        "watch": "Track large-customer growth, net retention and free cash flow per diluted share. Require evidence that agent traffic converts into paid security or compute.",
+        "sources": [
+            [
+                "FY2025 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm"
+            ],
+            [
+                "Q3 2026 results",
+                "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/"
+            ],
+            [
+                "Shopify",
+                "https://www.cloudflare.com/case-studies/shopify/"
+            ],
+            [
+                "beehiiv integration",
+                "https://www.cloudflare.com/press/press-releases/2026/cloudflare-and-beehiiv-introduce-ai-crawl-controls-to-help-independent-publishers-navigate-the-ai-era/"
+            ],
+            [
+                "Origin authentication",
+                "https://blog.cloudflare.com/post-quantum-authentication-to-origins/"
+            ]
+        ]
+    },
+    {
+        "ticker": "AKAM",
+        "name": "Akamai",
+        "financial": "FY2025 sales of $4.208B included $2.243B security (53%), $1.257B delivery and $708M cloud computing. Security grew 10% as delivery fell 5%. In 2026 Akamai regrouped nonsecurity lines. Q3 security reached $622M, up 9%.",
+        "legacy": "Content delivery, Prolexic DDoS mitigation, application and API protection, Bot Manager and Guardicore segmentation. Cloud infrastructure competes for investment capital.",
+        "ai": "Automated abuse raises the value of keeping legitimate transactions available. Firewall for AI extends application protection to model-facing services. Selling it through existing accounts could lower acquisition cost.",
+        "pq": "Akamai documents hybrid post-quantum protection on eligible client-to-edge connections. This may defend renewals. Customers still have separate migration decisions beyond that connection.",
+        "customer": "All Nippon Airways used App & API Protector and Bot Manager to keep reservation traffic available while limiting automated queries. No customer represented 10% of FY2025 sales.",
+        "moat": "Carrier relationships, distributed capacity, managed mitigation and years of application traffic are costly to replicate. These assets work across hosting providers.",
+        "risk": "Cloud vendors can bundle basic protection. Falling delivery prices and infrastructure spending can absorb the earnings from growing security sales.",
+        "watch": "Compare incremental security gross profit with lost delivery profit where disclosed. Track company cash flow after infrastructure spending and contracted cloud utilization.",
+        "sources": [
+            [
+                "FY2025 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000022/akam-20251231.htm"
+            ],
+            [
+                "Q3 2026 recast",
+                "https://www.ir.akamai.com/static-files/9c5537d1-84b3-414e-9b2c-9212ee97fa30"
+            ],
+            [
+                "All Nippon Airways",
+                "https://www.akamai.com/site/en/documents/case-study/2024/ana.pdf"
+            ],
+            [
+                "Firewall for AI",
+                "https://www.ir.akamai.com/news-releases/news-release-details/akamai-firewall-ai-enables-secure-ai-applications-advanced"
+            ],
+            [
+                "Edge PQ support",
+                "https://techdocs.akamai.com/delivery-mgr-rules/reference/latest-pqc-client-to-edge"
+            ]
+        ]
+    },
+    {
+        "ticker": "FFIV",
+        "name": "F5",
+        "financial": "FY ended September 2026 sales reached $3.417B. Systems contributed $923M, software $870M and services $1.623B. Systems accounted for $218M of the $285M increase in product revenue. Refresh timing matters.",
+        "legacy": "BIG-IP traffic management and application delivery, NGINX software, web firewalls, bot defense, DDoS protection and maintenance across private and public environments.",
+        "ai": "F5 sells runtime controls for applications and AI agents. Existing application teams can buy a common policy across models as they expand beyond one cloud.",
+        "pq": "BIG-IP fleet reporting shows customers where post-quantum support and use differ. The investment opportunity is a paid software upgrade, maintenance renewal or equipment refresh during migration.",
+        "customer": "Bank Mega used BIG-IP DNS to distribute traffic between two sites for its M-Smile banking app. The case illustrates the cost of interrupting an established deployment.",
+        "moat": "Application teams already trust F5 with availability and change approvals. Replacing embedded traffic infrastructure takes coordination across many applications.",
+        "risk": "Cloud-native load balancing can bypass F5 on new applications. A temporary hardware refresh can flatter growth, and a vendor security incident can erode trust.",
+        "watch": "Compare software subscriptions and service renewals with the systems cycle. Look for disclosed paid AI or cryptography upgrades before assuming faster recurring growth.",
+        "sources": [
+            [
+                "FY2026 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm"
+            ],
+            [
+                "Q4 FY2026 results",
+                "https://www.f5.com/company/news/press-releases/earnings-q4-fy26"
+            ],
+            [
+                "Bank Mega",
+                "https://www.f5.com/case-studies/bank-mega-boosts-its-superapp-resilience-and-performance-with-f5"
+            ],
+            [
+                "Runtime protection",
+                "https://www.f5.com/company/news/press-releases/f5-accelerates-ai-security-with-integrated-runtime-protection-for-enterprise-ai-at-scale"
+            ],
+            [
+                "Fleet readiness",
+                "https://clouddocs.f5.com/products/insight/latest/fleet_management/post_quantum_readiness/pqc_readiness.html"
+            ]
+        ]
+    },
+    {
+        "ticker": "RBRK",
+        "name": "Rubrik",
+        "financial": "FY ended January 2026 revenue rose 48% to $1.316B, including $1.264B subscriptions (96%). Q3 FY2027 revenue grew 32% to $461.5M. Subscription annual recurring revenue reached $1.78B at October 31, 2026.",
+        "legacy": "Backup, data retention, ransomware recovery and identity restoration across data centers, cloud services and enterprise applications. Older appliance and perpetual-license sales are a small share.",
+        "ai": "More automated actions raise the cost of a bad decision or compromised account. Rubrik announced Agent Rewind to reverse supported changes. Demand depends on application coverage and customers paying for recovery guarantees.",
+        "pq": "Indirect. Long retention creates a need to preserve confidentiality and access through key changes. Assign no incremental sales until customers purchase a documented migration or archive service.",
+        "customer": "Renown Health describes using Rubrik Identity Recovery to restore its directory and bring clinical applications back online after disruption.",
+        "moat": "A lab can recommend a rollback. Customers still need independent historical copies, permissions and tested recovery workflows when their primary provider or agent fails.",
+        "risk": "Native backup bundles and competing recovery platforms can compress prices. Reported cash growth can overstate per-share gains when stock compensation is large.",
+        "watch": "Follow net new subscription ARR, growth in large accounts, paid identity and agent recovery adoption, and cash generation per diluted share.",
+        "sources": [
+            [
+                "FY2026 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000013/rbrk-20260131.htm"
+            ],
+            [
+                "Q3 FY2027 results",
+                "https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+            ],
+            [
+                "Renown Health",
+                "https://www.rubrik.com/content/dam/rubrik/cxo/case-studies/renownhealth/final-renown-health.pdf"
+            ],
+            [
+                "Agent Rewind announcement",
+                "https://ir.rubrik.com/news-events/press-releases/news-details/2025/Rubrik-Unveils-Agent-Rewind-For-When-AI-Agents-Go-Awry/default.aspx"
+            ]
+        ]
+    },
+    {
+        "ticker": "S",
+        "name": "SentinelOne",
+        "financial": "FY ended January 2026 sales grew 22% to $1.001B. Annualized recurring revenue reached $1.119B. The subscription platform spans endpoint, cloud, identity and security operations. Q2 FY2027 sales rose 21% to $292M.",
+        "legacy": "Singularity endpoint protection, cloud workload monitoring, identity protection, security analytics and managed response through Vigilance.",
+        "ai": "Purple AI assists analysts. Prompt Security extends coverage to employee AI use and agents. The strongest use case combines analysis with action on devices the customer has already enrolled.",
+        "pq": "Peripheral. Endpoint distribution may help customers oversee software transitions. Assign no direct cryptography revenue premium without evidence of a paid product.",
+        "customer": "Aston Martin describes using SentinelOne to protect global endpoints and selecting Vigilance XDR for managed response. The filing distinguishes channel concentration from end customers, each below 10% of FY2026 sales.",
+        "moat": "Deployed endpoint software and managed response relationships give SentinelOne authority a standalone model lacks. That advantage is weaker against Microsoft and CrowdStrike, which also have distribution.",
+        "risk": "Labs can commoditize analyst assistants and suites can discount endpoint protection. Sustained sales costs and dilution can consume operating leverage.",
+        "watch": "Look for faster net new ARR, more customers above $100K ARR, cross-sales beyond endpoints and improving GAAP operating margins.",
+        "sources": [
+            [
+                "FY2026 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000020/s-20260131.htm"
+            ],
+            [
+                "Q2 FY2027 results",
+                "https://investors.sentinelone.com/press-releases/news-details/2026/SentinelOne-Announces-Second-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx"
+            ],
+            [
+                "Aston Martin",
+                "https://www.sentinelone.com/customers/aston-martin/"
+            ],
+            [
+                "Prompt Security announcement",
+                "https://investors.sentinelone.com/press-releases/news-details/2025/SentinelOne-to-Acquire-Prompt-Security-to-Advance-GenAI-Security-and-Agent-Security-Strategy/default.aspx"
+            ]
+        ]
+    },
+    {
+        "ticker": "MSFT",
+        "name": "Microsoft · Azure",
+        "financial": "FY June 2026 revenue was $331.84B. Intelligent Cloud earned $56.97B on $137.79B of sales. Productivity and Business Processes contributed $140.00B of sales and More Personal Computing $54.05B. Security spans these businesses.",
+        "legacy": "Entra manages access, Defender protects endpoints and email, Sentinel serves security teams, and Azure sells DDoS protection. Enterprise subscriptions and cloud usage give Microsoft several ways to charge.",
+        "ai": "Identity and mailbox context help distinguish impersonation from routine activity. Security Copilot helps analysts prioritize investigations across that installed base.",
+        "pq": "Microsoft introduced hybrid post-quantum key exchange in Windows TLS. Wide distribution helps customers migrate, but a bundled operating-system upgrade may earn little incremental revenue.",
+        "customer": "ZS Associates moved security operations to Sentinel and adopted Security Copilot.",
+        "moat": "Highest distribution advantage. A lab can summarize alerts, but employers already delegate directory, device and email policy to Microsoft.",
+        "risk": "A common supplier concentrates outage and trust risk. Customers can insist on independent oversight. Bundling limits visible price uplift.",
+        "watch": "Watch paid suite upgrades, Sentinel usage and retention after Copilot rollout. More included features with flat spend weaken the incremental sales case.",
+        "sources": [
+            [
+                "FY26 10-K",
+                "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm"
+            ],
+            [
+                "ZS deployment",
+                "https://www.microsoft.com/en/customers/story/27375-z-s-associates-inc-microsoft-security-copilot"
+            ],
+            [
+                "Azure DDoS",
+                "https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-faq"
+            ],
+            [
+                "Windows transition",
+                "https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619"
+            ]
+        ]
+    },
+    {
+        "ticker": "AMZN",
+        "name": "Amazon · AWS",
+        "financial": "FY2025 AWS generated $128.73B of $716.92B group sales and $45.61B of operating income. North America and International make up the other segments. AWS includes compute, storage and databases alongside security.",
+        "legacy": "AWS protects its infrastructure and sells tenants Shield DDoS coverage, web filtering, GuardDuty monitoring and key management. Customers still control their permissions and data policies.",
+        "ai": "GuardDuty uses cloud activity to flag suspicious behavior even when AI scales abuse. Bedrock Guardrails serves teams building AI applications. Usage and retained workloads are the economic channels.",
+        "pq": "AWS added hybrid ML-KEM transport support to KMS, Certificate Manager and Secrets Manager. Standard upgrades protect existing consumption. Managed keys can generate continuing usage fees.",
+        "customer": "Warner Bros. Discovery describes using GuardDuty for container and broader AWS monitoring.",
+        "moat": "A lab lacks direct ownership of AWS infrastructure and billing. AWS can distribute protection wherever customers already consume compute.",
+        "risk": "Customers spanning multiple clouds may choose independent vendors. Included protection can increase costs without an equivalent increase in fees.",
+        "watch": "Track AWS margins alongside growth and demand for paid monitoring. Cloud sales alone cannot establish security adoption.",
+        "sources": [
+            [
+                "FY25 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+            ],
+            [
+                "Warner Bros. Discovery",
+                "https://aws.amazon.com/guardduty/customers/"
+            ],
+            [
+                "Shield and WAF",
+                "https://docs.aws.amazon.com/decision-guides/latest/decision-guides/waf-or-shield.html"
+            ],
+            [
+                "Bedrock Guardrails",
+                "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use.html"
+            ],
+            [
+                "AWS post-quantum rollout",
+                "https://aws.amazon.com/blogs/security/ml-kem-post-quantum-tls-now-supported-in-aws-kms-acm-and-secrets-manager/"
+            ]
+        ]
+    },
+    {
+        "ticker": "GOOGL",
+        "name": "Alphabet · Google Cloud",
+        "financial": "FY2025 Google Cloud, including Workspace, generated $58.71B of $402.84B group sales and $13.91B of operating income. Google Services and Other Bets round out the group. The period predates the Wiz acquisition.",
+        "legacy": "Google Cloud Storage (GCS) holds customer objects within Google Cloud. Cloud Armor covers web and DDoS protection. Cloud KMS manages keys. Mandiant sells expertise and incident response.",
+        "ai": "Gemini assists security teams using Google threat intelligence. Wiz, acquired March 11, 2026, adds visibility into customer workloads across competing clouds and AI environments.",
+        "pq": "Cloud KMS offers post-quantum signature options. A customer may buy managed signing while the underlying algorithms remain public standards.",
+        "customer": "Pasco Sheriff’s Office consolidated monitoring in Google Security Operations and uses Gemini and Mandiant expertise.",
+        "moat": "Google owns a model lab, cloud infrastructure and incident expertise. Wiz broadens its reach beyond Google-hosted customers.",
+        "risk": "Rivals can challenge Wiz’s neutrality under Google ownership. Advertising still dominates group economics.",
+        "watch": "Look for Wiz renewals on Azure and AWS, paid SecOps expansion and Cloud margins after integration. Adjust growth comparisons for the acquisition.",
+        "sources": [
+            [
+                "FY25 10-K",
+                "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm"
+            ],
+            [
+                "Pasco deployment",
+                "https://cloud.google.com/customers/pascosheriffsoffice"
+            ],
+            [
+                "Wiz closing",
+                "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/wiz-acquisition/"
+            ],
+            [
+                "Cloud Armor",
+                "https://cloud.google.com/security/products/armor"
+            ],
+            [
+                "Cloud KMS signatures",
+                "https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms"
+            ]
+        ]
+    },
+    {
+        "ticker": "CSCO",
+        "name": "Cisco Systems",
+        "financial": "FY July 2026 sales were $63.3B. Security product revenue grew 2% to $8.23B, about 13% of group sales. Networking grew 22% to $34.67B. These are product categories within geographic segments. Services are separate.",
+        "legacy": "Routers, switches, firewalls, Duo identity, Umbrella web protection and Splunk analytics reach network buyers and security teams through a common channel.",
+        "ai": "Cisco AI Defense addresses enterprise AI use. Its Shirudo collaboration with OpenAI illustrates how a model supplier can partner on agent security while competing for the same software budget.",
+        "pq": "Router support for post-quantum key exchange gives network teams an upgrade path. Revenue depends on support contracts and hardware refreshes where existing equipment falls short.",
+        "customer": "Hitachi used Duo and Umbrella to protect employee access during its shift to hybrid work.",
+        "moat": "Physical network distribution is hard for labs to replicate. Splunk gives Cisco a second buyer in security operations.",
+        "risk": "Labs can compress pricing for analytical features. Customers can refresh networks while retaining a rival security suite. FY26 growth diverged sharply across these categories.",
+        "watch": "Compare Security product growth with Networking and track Splunk renewals. A sustained gap weakens the cross-selling case.",
+        "sources": [
+            [
+                "FY26 10-K",
+                "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm"
+            ],
+            [
+                "Hitachi deployment",
+                "https://umbrella.cisco.com/blog/hitachi-sase-how-umbrella-duo-delivered-identity-security"
+            ],
+            [
+                "Cisco AI Defense",
+                "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m03/cisco-reimagines-security-for-the-agentic-workforce.html"
+            ],
+            [
+                "OpenAI collaboration",
+                "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
+            ],
+            [
+                "Router transition",
+                "https://blogs.cisco.com/cisco-devnet/post-quantum-key-exchange-on-cisco-routers-ipsec-series-part-9"
+            ]
+        ]
+    },
+    {
+        "ticker": "IBM",
+        "name": "IBM",
+        "financial": "FY2025 group sales were $67.54B, including $29.96B Software, $21.06B Consulting and $15.72B Infrastructure. Financing and other adjustments account for the balance. Quantum migration spans multiple units.",
+        "legacy": "Mainframes host regulated workloads. Guardium covers data security, Verify handles identity and consultants implement changes across legacy estates.",
+        "ai": "Guardium AI Security integrates with watsonx.governance to identify AI use and manage data exposure. The buyer is often accountable for compliance as well as incident prevention.",
+        "pq": "IBM can sell cryptographic inventory software, migration services and mainframe upgrades. Persistent monitoring after a migration would improve the recurring revenue mix.",
+        "customer": "Atruvia agreed to use IBM z17 for core banking. Vodafone separately demonstrated an IBM Quantum Safe concept for Secure Net. The demonstration provides no contract value.",
+        "moat": "A lab can automate inventory analysis. Banks still need a supplier that understands their mainframe dependencies and takes responsibility for implementing changes.",
+        "risk": "Migration projects can end after one cycle. Automation can cut billable hours, and mainframe refresh timing obscures underlying demand.",
+        "watch": "Seek named production migrations, recurring software renewals and consulting margins. Discount pilots until customers commit deployment budgets.",
+        "sources": [
+            [
+                "FY25 10-K",
+                "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm"
+            ],
+            [
+                "Segment results",
+                "https://newsroom.ibm.com/2026-01-28-IBM-RELEASES-FOURTH-QUARTER-RESULTS"
+            ],
+            [
+                "Atruvia agreement",
+                "https://newsroom.ibm.com/2025-11-19-atruvia-and-ibm-sign-long-term-agreement-to-future-proof-it-platforms-for-autonomous-and-sustainable-banking"
+            ],
+            [
+                "Vodafone demonstration",
+                "https://newsroom.ibm.com/2025-03-03-vodafone-and-ibm-work-to-future-proof-smartphone-security-with-quantum-safe-cryptography"
+            ],
+            [
+                "Quantum Safe",
+                "https://www.ibm.com/products/quantum-safe"
+            ],
+            [
+                "Guardium AI Security",
+                "https://www.ibm.com/new/announcements/unlock-trustworthy-ai-with-integrated-governance-and-security"
+            ]
+        ]
+    }
+];
+  // Quote USD, equity cap $bn, reported quarter $m, month, growth %, net margin %,
+  // exit P/E, downside growth haircut (points), upside migration lift (points).
+  const inputs = {
+    PANW:[465.30,389.81246,3445,'Oct',19,27,35,4,2],
+    CRWD:[268.27,282.270743,1583.419,'Oct',23,26,38,6,0],
+    NET:[372.50,133.343706,782.5,'Sep',27,21,42,4,1],
+    FTNT:[164.11,121.719566,2078.4,'Sep',14,30,29,3,2],
+    ZS:[298.60,48.533391,949.326,'Oct',17,23,32,7,1],
+    OKTA:[236.34,42.781166,834,'Oct',13,23,28,7,0],
+    RBRK:[113.12,23.494702,461.5,'Oct',21,19,34,5,0],
+    FFIV:[376.92,21.707285,917,'Sep',6,23,21,4,2],
+    AKAM:[103.44,15.613936,1122,'Sep',6,15,19,3,1],
+    S:[27.505,9.378349,292,'Jul',15,15,25,9,0]
+  };
+  const rationale = {
+    PANW:'Cross-selling identity into firewall renewals supports a premium. Acquisitions lift the starting quarter. Sustaining 19% requires organic expansion.',
+    CRWD:'Existing sensors support module sales. The margin assumes lower compensation intensity as revenue scales. Automated triage faces lab competition.',
+    NET:'The original high growth assumption already gives credit for compute and agent traffic. A premium multiple requires better network utilization and paid conversion.',
+    FTNT:'Services compound behind appliance renewals. Hardware efficiency supports the highest margin here. A slower refresh cycle limits the multiple.',
+    ZS:'Traffic policy can expand with existing customers. Microsoft and network suites can discount access aggressively, driving a large downside cut.',
+    OKTA:'Agent permissions can offset slower employee seat growth. Entra limits pricing. Margin expansion assumes lower selling expense per renewal.',
+    RBRK:'Recovery demand survives cheaper analysis. The model requires a transition from rapid subscription growth to sustained after-compensation profitability.',
+    FFIV:'A modest growth rate discounts the equipment cycle. Mature services support margins. Paid fleet replacement is the main quantum upside.',
+    AKAM:'Security growth must absorb delivery weakness. Compute investment constrains profits. A low multiple reflects that mix and capital intensity.',
+    S:'Independent endpoint competition limits pricing. Even the base case assumes meaningful operating leverage. A bundled alternative creates the largest downside haircut.'
+  };
+  const references = {
+    standards:['NIST · three final standards','https://csrc.nist.gov/News/2024/postquantum-cryptography-fips-approved/'],
+    transition:['NIST · transition guidance','https://csrc.nist.gov/pubs/ir/8547/final'],
+    trust:['DigiCert · migration plan','https://www.digicert.com/blog/digicert-post-quantum-infrastructure-migration-plan'],
+    cert:['DigiCert · lifecycle sales','https://www.digicert.com/news/digicert-trust-lifecycle-manager-growth-accelerates'],
+    lab:['OpenAI · Codex Security','https://openai.com/index/codex-security-now-in-research-preview/'],
+    partners:['Anthropic · infrastructure partners','https://www.anthropic.com/news/anthropic-cyber-mission'],
+    fraud:['Microsoft · impersonation and invoice fraud','https://www.microsoft.com/en-us/security/blog/2026/09/10/protecting-organizations-ai-assisted-executive-impersonation-invoice-fraud/'],
+    email:['Proofpoint · email protection','https://www.proofpoint.com/us/threat-reference/ai-email-security'],
+    bug:['Global X · BUG fund universe','https://www.globalxetfs.com/funds/bug/']
+  };
+  const url='#study?topic=cybersecurity';
+  const tabs={thesis:'Thesis',chain:'Value chain',companies:'Companies & customers',funds:'Model portfolios',model:'Valuation inputs',ledger:'Filing audit',review:'Model review'};
+  const defaults=()=>({amount:10000,hurdle:8,premium:2,rate:10,terminal:3,bear:25,bull:25,close:75,scenario:'blend',edits:{}});
+  let state=defaults();
+  const esc=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+  const num=(v,d=1)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+  const pct=v=>num(v*100)+'%';
+  const signed=v=>(v>0?'+':'')+num(v);
+  const cash=v=>'$'+num(v,0);
+  const bn=v=>'$'+num(v)+'B';
+  const link=([label,href])=>`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`;
+  const cite=(...keys)=>'<div class="cy-links">'+keys.map(k=>link(references[k]??notices[k])).join('')+'</div>';
+  const go=(tab,label,extra='')=>`<a href="${url}&tab=${tab}${extra}">${label}</a>`;
+  const company=t=>go('companies',t,'&issuer='+t);
+  const table=(headers,rows)=>`<div class="cy-scroll" tabindex="0"><table><thead><tr>${headers.map(h=>'<th>'+h+'</th>').join('')}</tr></thead><tbody>${rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')}</tbody></table></div>`;
+  const sum=(rows,fn)=>rows.reduce((a,r)=>a+fn(r),0);
+  const annual=x=>Math.pow(x,1/5)-1;
+  const evidence={
+  "PANW": [
+    "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm"
+  ],
+  "CRWD": [
+    "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm"
+  ],
+  "NET": [
+    "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000060/q326exhibit991.htm"
+  ],
+  "FTNT": [
+    "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1262039/000126203926000024/ftntq3-2026ex991.htm"
+  ],
+  "OKTA": [
+    "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000087/okta-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/okta-10312026_ex991.htm"
+  ],
+  "ZS": [
+    "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000257/zs-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1713683/000119312526470942/d255961dex991.htm"
+  ],
+  "AKAM": [
+    "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000097/exhibit991-q32026.htm"
+  ],
+  "FFIV": [
+    "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000077/ffiv-20260930.htm",
+    "https://www.sec.gov/Archives/edgar/data/1048695/000104869526000074/ex991-q426earningsreleasef.htm"
+  ],
+  "RBRK": [
+    "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000068/rbrk-20261031.htm",
+    "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm"
+  ],
+  "S": [
+    "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000055/s-20260731.htm",
+    "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000052/sentineloneq227exhibit991.htm"
+  ]
+};
+  const notices={
+    deal:['Merger terms · SEC','https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/tm2630454d1_ex99-1.htm'],
+    conditions:['Exchange cap and fees · SEC','https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/R25.htm'],
+    applied:['Applied Compute · SEC','https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/panw-20261117.htm'],
+    notes:['Akamai financing · SEC','https://www.sec.gov/Archives/edgar/data/1086222/000119312526458699/d58145d8k.htm'],
+    sentinel:['SentinelOne financing · SEC','https://www.sec.gov/Archives/edgar/data/1583708/000110465926116654/tm2627397d1_8k.htm'],
+    buyback:['SentinelOne use of proceeds · SEC','https://www.sec.gov/Archives/edgar/data/1583708/000110465926116654/tm2627397d1_ex99-2.htm'],
+    nsa:['NSA · December 2','https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/'],
+    joint:['Eight signatories · December 2','https://openai.com/index/joint-statement-post-quantum-cryptography/'],
+    cibr:['First Trust · rolling CIBR holdings','https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Print=Y&Ticker=CIBR'],
+    vrns:['Proofpoint and Varonis · SEC','https://www.sec.gov/Archives/edgar/data/1361113/000121390026109901/ea030861001ex99-1.htm']
+  };
+  // Financial statement inputs are USD millions. Shares are basic millions, all classes.
+  // Fiscal YTD periods match the linked statement. Capex includes disclosed cash software additions.
+  const filings={
+    PANW:{shares:821,asOf:'Nov 11',prior:404.58,cibr:8.28,fy:11480,ytd:3445,last:2474,months:3,op:96,sbc:596,cfo:1929,capex:87,liquid:9135,debt:1930,guide:14545,end:7,range:'Jul 27 · 14,520–14,570'},
+    CRWD:{shares:1030.596521,asOf:'Nov 19',prior:239.25,cibr:8.10,fy:4812.005,ytd:4439.945,last:3506.630,months:9,op:-64.588,sbc:1024.712,cfo:1786.381,capex:459.817,liquid:5366.651,debt:746.588,guide:6081.1,end:1,range:'Jan 27 · 6,078–6,084'},
+    NET:{shares:358.392255,asOf:'Oct 22',prior:329.98,cibr:4.23,fy:2167.937,ytd:2118.329,last:1553.430,months:9,op:-335.616,sbc:441.742,cfo:491.259,capex:268.721,liquid:5128.693,debt:4441.9,guide:2963.5,end:0,range:'Dec 26 · 2,963–2,964'},
+    FTNT:{shares:734.709741,asOf:'Oct 27',prior:147.84,cibr:6.76,fy:6799.6,ytd:5975.9,last:4894.6,months:9,op:1973.6,sbc:231.9,cfo:3066.7,capex:212.8,liquid:5318.4,debt:497.1,guide:8170,end:0,range:'Dec 26 · 8,125–8,215'},
+    ZS:{shares:164.128710,asOf:'Nov 25',prior:264.94,cibr:4.81,fy:3352.523,ytd:949.326,last:788.112,months:3,op:-33.242,sbc:233.086,cfo:541.043,capex:124.559,liquid:3891.241,debt:1696.705,guide:null,end:-2,range:'Withdrawn · Oct 26 LTM'},
+    OKTA:{shares:174.964734,asOf:'Nov 27',prior:210.34,cibr:4.48,fy:2919,ytd:2404,last:2158,months:9,op:266,sbc:342,cfo:741,capex:18,liquid:2251,debt:0,guide:3243,end:1,range:'Jan 27 · 3,241–3,245'},
+    RBRK:{shares:209.173762,asOf:'Nov 23',prior:102.01,cibr:2.41,fy:1316.191,ytd:1275.842,last:938.507,months:9,op:-182.945,sbc:281.058,cfo:270.823,capex:35.276,liquid:1775.839,debt:1133.997,guide:1733,end:1,range:'Jan 27 · 1,732–1,734'},
+    FFIV:{shares:56.936090,asOf:'Nov 12',prior:331.72,cibr:2.71,fy:3416.669,ytd:3416.669,last:0,months:12,op:818.215,sbc:261.013,cfo:959.489,capex:90.545,liquid:1590.528,debt:0,guide:3416.669*1.085,end:9,range:'Sep 27 · FY26 × 1.085'},
+    AKAM:{shares:144.229175,asOf:'Nov 2',prior:94.97,cibr:1.80,fy:4208.175,ytd:3295.253,last:3113.263,months:9,op:303.499,sbc:406.888,cfo:1071.811,capex:1022.755,liquid:4238.579,debt:7567.687,guide:4452.5,end:0,range:'Dec 26 · 4,440–4,465'},
+    S:{shares:348.049117,asOf:'Aug 21',prior:25.63,cibr:1.37,fy:1001.278,ytd:568.638,last:471.212,months:6,op:-170.479,sbc:167.003,cfo:31.948,capex:14.469,liquid:655.248,debt:0,guide:1204.5,end:1,range:'Jan 27 · 1,202–1,207'}
+  };
+  // DCF assumptions are independently specified from the exit earnings cases.
+  // Initial sales growth, mature EBIT margin, incremental sales per dollar reinvested.
+  const operating={
+    PANW:[16,29,3],CRWD:[20,27,3],NET:[24,24,1.7],FTNT:[13,32,3],
+    ZS:[16,24,2.8],OKTA:[11,24,3],RBRK:[19,22,2.5],FFIV:[6,24,2.5],
+    AKAM:[12,18,1.2],S:[13,15,2.5]
+  };
+  const tests={
+    PANW:'Require two quarters of comparable organic growth above 15% and rising GAAP operating margin. Reprice Idira if renewals need concessions.',
+    CRWD:'Require recurring growth above 20% and stock compensation below 18% of sales. Track module adoption after integration.',
+    NET:'Require positive GAAP operating profit and disclosed paid agent or security expansion. Traffic growth alone earns no premium.',
+    FTNT:'Require services growth above 15% with operating margin above 30% through a slower equipment quarter.',
+    ZS:'Revisit at the proxy, any exchange adjustment and the first post-close renewal cycle. On a break, require fresh standalone guidance.',
+    OKTA:'Require paid machine-identity growth and two quarters above 15% GAAP operating margin. Monitor Entra displacement.',
+    RBRK:'Require positive trailing cash after capex and equity compensation alongside subscription ARR growth above 20%.',
+    FFIV:'Require services growth above 5% through a hardware slowdown and evidence of paid cryptographic upgrades.',
+    AKAM:'Require security growth above 10% and positive trailing cash after capex and equity compensation. Check financing before crediting compute growth.',
+    S:'Refresh the July accounts and share count after the next filing. Require a narrowing GAAP loss and positive trailing cash after equity compensation.'
+  };
+  const cases={blend:'Expected wealth',bear:'Labs and clouds bundle',base:'Base earnings',bull:'Paid AI and migration',quantum:'Paid migration only',rerate:'Exit multiples fall 25%',leaders:'Leaders take share',close:'Deal closes',break:'Deal breaks',integration:'Costly integration',dilution:'Extra issuance',flat:'No further margin gains'};
+  const dollars=v=>'$'+num(v,2);
+  const bp=v=>signed(v*10000)+' bp';
+  const source=(t,i,label)=>link([label,evidence[t][i]]);
+  const ltm=f=>f.months===12?f.fy:f.fy+f.ytd-f.last;
+  const weights=()=>({bear:state.bear/100,base:(100-state.bear-state.bull)/100,bull:state.bull/100});
+  const expectation=fn=>sum(Object.entries(weights()),([k,w])=>w*fn(k));
+  const hurdle=()=>1+(state.hurdle+state.premium)/100;
+  const ownership=t=>t==='PANW'?filings.PANW.shares/(filings.PANW.shares+4500/337.16):1;
+  const exchange=1.135;
+  const crShare=filings.CRWD.shares/(filings.CRWD.shares+exchange*filings.ZS.shares);
+  function allocateDeal(own,probability,friction=0){
+    const combined=(own.CRWD+own.ZS)*(1-friction);
+    return {...own,CRWD:own.CRWD*(1-probability)+combined*probability*crShare,
+      ZS:own.ZS*(1-probability)+combined*probability*(1-crShare)};
+  }
+  function operatingInputs(t){
+    const edits=state.edits[t]||{};
+    const [growth,margin,efficiency]=operating[t];
+    return [edits.dg??growth,edits.dm??margin,edits.eff??efficiency];
+  }
+  function cashModel(t,rate,terminalGrowth){
+    const f=filings[t];
+    const [start,mature,efficiency]=operatingInputs(t);
+    const anchorGrowth=operating[t][0];
+    const tax=.22,initialMargin=f.op/f.ytd;
+    let sales=(f.guide??ltm(f))/(1+anchorGrowth/100)**(f.end/12);
+    let interim=0;
+    const years=[];
+    for(let year=1;year<=10;year++){
+      const fade=Math.max(0,(year-5)/5);
+      const growth=start/100*(1-fade)+terminalGrowth*fade;
+      const margin=initialMargin+(mature/100-initialMargin)*Math.min(year/7,1);
+      const increase=sales*growth;
+      sales+=increase;
+      const operatingProfit=sales*margin;
+      const cash=operatingProfit-Math.max(0,operatingProfit)*tax-increase/efficiency;
+      const pv=cash/(1+rate)**year;
+      interim+=pv;
+      years.push({year,sales,margin,cash,pv});
+    }
+    const nextProfit=sales*(1+terminalGrowth)*mature/100*(1-tax);
+    const terminal=nextProfit*(1-terminalGrowth/.15)/(rate-terminalGrowth)/(1+rate)**10;
+    const net=f.liquid-f.debt;
+    const equity=Math.max(0,interim+terminal+net)*ownership(t);
+    return {equity,interim,terminal,net,years};
+  }
+  function earningsSales(t,growth){
+    const f=filings[t];
+    // Management guides to 17–22% constant-currency growth in 2027 and >$7B in 2028.
+    // Discount the infrastructure ramp and expose our shortfall versus management.
+    if(t==='AKAM')return f.guide*1.17*1.15*(1+growth)**3;
+    return (f.guide??ltm(f))*(1+growth)**(5-f.end/12);
+  }
+  function calculate(){
+    const rows=Object.entries(inputs).map(([ticker,[price,oldCap,quarter,month,g,m,pe,cut,lift]])=>{
+      const f=filings[ticker],edited=state.edits[ticker]||{};
+      const growth=edited.g??g,margin=edited.m??m,multiple=edited.pe??pe;
+      const cap=price*f.shares;
+      const sales=earningsSales(ticker,growth/100);
+      const terminal=(dg,dm,factor)=>earningsSales(ticker,(growth+dg)/100)*(margin+dm)/100*multiple*factor*ownership(ticker);
+      const base=terminal(0,0,1);
+      const own={base,bear:terminal(-cut,-5,.75),bull:terminal(4+lift,3,1.15),
+        quantum:terminal(lift,0,1),rerate:base*.75,close:base,break:base,integration:base,
+        dilution:base/1.02**5,flat:sales*Math.max(0,f.op/f.ytd)*.78*multiple*ownership(ticker),
+        leaders:['PANW','CRWD','NET'].includes(ticker)?terminal(6,3,1.2):terminal(-3,-2,1)};
+      const requiredSales=cap*hurdle()**5/(margin/100*multiple*ownership(ticker));
+      const required=ticker==='AKAM'?(requiredSales/(f.guide*1.17*1.15))**(1/3)-1:
+        (requiredSales/(f.guide??ltm(f)))**(1/(5-f.end/12))-1;
+      const dcf=cashModel(ticker,state.rate/100,state.terminal/100);
+      return {ticker,price,oldCap,quarter,month,growth,margin,multiple,cut,lift,cap,sales,required,dcf,own,values:{}};
+    });
+    const prob=state.close/100;
+    const keyed=fn=>Object.fromEntries(rows.map(r=>[r.ticker,fn(r)]));
+    const cashEquity=allocateDeal(keyed(r=>r.dcf.equity),prob);
+    for(const k of Object.keys(cases).filter(k=>k!=='blend')){
+      const p=k==='break'?0:['close','integration'].includes(k)?1:prob;
+      const values=allocateDeal(keyed(r=>r.own[k]),p,k==='integration' ? .15 : 0);
+      for(const r of rows)r.values[k]=values[r.ticker];
+    }
+    const total=sum(rows,r=>r.cap),fairTotal=sum(rows,r=>cashEquity[r.ticker]);
+    for(const r of rows){
+      const f=filings[r.ticker];
+      r.values.blend=expectation(k=>r.values[k]);
+      r.market=r.cap/total;
+      r.forward=fairTotal>0?cashEquity[r.ticker]/fairTotal:0;
+      r.equal=1/rows.length;
+      r.dcfPrice=cashEquity[r.ticker]/f.shares;
+      r.entry=r.values.blend/hurdle()**5/f.shares;
+      r.ceiling=Math.min(r.entry,r.dcfPrice);
+      r.pass=r.price<=r.ceiling;
+    }
+    return rows;
+  }
+  // Keep launch weights fixed for attribution across later edits in this session.
+  const launch=calculate();
+  const payoff=(rows,fund,scenario)=>sum(rows,r=>r[fund]*r.values[scenario]/r.cap);
+  function branchAverage(rows,fund,transform){
+    const p=state.close/100;
+    return expectation(k=>{
+      const own=Object.fromEntries(rows.map(r=>[r.ticker,r.own[k]]));
+      const closed=allocateDeal(own,1);
+      const result=values=>sum(rows,r=>r[fund]*values[r.ticker]/r.cap);
+      return p*transform(result(closed))+(1-p)*transform(result(own));
+    });
+  }
+  // Recreate the original run exactly, then change one data convention at a time.
+  function legacy(useFiled,useTrailing){
+    const rows=Object.entries(inputs).map(([t,[price,cap,q,month,g,m,pe,cut,lift]])=>{
+      const f=filings[t],sales=useTrailing?ltm(f):q*4;
+      const v=(dg,dm,p)=>sales*(1+(g+dg)/100)**5*(m+dm)/100*pe*p;
+      return {cap:useFiled?price*f.shares:cap*1000,value:.25*v(-cut,-5,.75)+.5*v(0,0,1)+.25*v(4+lift,3,1.15)};
+    });
+    return [sum(rows,r=>r.value)/sum(rows,r=>r.cap),sum(rows,r=>r.value*r.value/r.cap)/sum(rows,r=>r.value),sum(rows,r=>r.value/r.cap)/rows.length].map(x=>pct(annual(x)));
+  }
+  const top=(rows,fund)=>[...rows].sort((a,b)=>b[fund]-a[fund]).slice(0,3);
+  const card=(label,value,note)=>`<div class="cy-stat"><small>${label}</small><strong>${value}</strong><span>${note}</span></div>`;
+  const section=(title,body)=>`<div class="cy-panel"><h2>${title}</h2>${body}</div>`;
+  const date='December 3, 2026 · 10:18 a.m. ET';
+  function thesis(rows){
+    return headline(rows)+`
+      ${section('Where profits may hold up',`<div class="cy-list">
+      <p><b>1. Enterprise policy · ${company('PANW')} and ${company('MSFT')}</b> A business can swap its analysis model quickly. Moving the rules that govern employee access, networks and incident decisions takes budget, retraining and approval. Microsoft can include more of that work in an existing license. Palo Alto has a better pitch to customers running several clouds.</p>
+      <p><b>2. Physical networks · ${company('FTNT')}, ${company('NET')}, ${company('AKAM')} and ${company('FFIV')}</b> A model can judge a request cheaply. Customers still need capacity to keep a store online, equipment in branches and a service provider accountable for uptime. Fortinet has the clearest appliance renewal business. Cloudflare has more upside if legitimate agent traffic becomes billable.</p>
+      <p><b>3. Devices and recovery · ${company('CRWD')} and ${company('RBRK')}</b> CrowdStrike sees activity across installed devices. Rubrik holds recovery history. The durable revenue comes from managing the response and restoring operations. A competing model could reduce the price of alert review at either vendor.</p>
+      <p><b>4. Quantum migration · ${company('IBM')}, ${company('CSCO')} and PANW</b> IBM can bill discovery and modernization, Cisco can refresh equipment, and Palo Alto can manage machine identities. Private certificate providers may capture recurring fees. A large engineering project can still generate little incremental revenue for shareholders.</p></div>${go('chain','Follow the customer budget →')}`)}
+      ${section('Can a model lab replace the vendor?',`<p>A lab can partner with an incumbent today, learn the workflow and sell directly tomorrow. OpenAI already offers code review through Codex Security. Anthropic names CrowdStrike and Palo Alto among its infrastructure partners. A partnership shows access to customers. It gives the incumbent no permanent claim on pricing.</p>
+      <p>Watch who owns the renewal. If a lab or cloud signs the enterprise contract, controls policy and relegates the specialist to a data feed, cut growth and the exit multiple. The downside case prices that risk. Even the most defensible products face procurement pressure.</p>${cite('lab','partners')}`)}
+      ${section('What would change the ranking',table(['Risk','Evidence to check','Investment consequence'],[
+        ['Suite discounts','Net retention, paid modules and organic recurring growth after acquisitions','Favor independent vendors only when customers pay to renew across clouds.'],
+        ['Fewer analyst seats','Revenue per protected workload versus analyst licenses','Cut seat growth if automation savings flow to customers.'],
+        ['Outages and liability','Credits, renewal losses and incident costs','A shared platform can spread failures across customers. Lower sustainable margins.'],
+        ['Free quantum upgrades','Paid certificate renewals, appliance orders and migration backlog','Remove the migration premium if milestones produce only free software updates.'],
+        ['Capital intensity','Network capex, compute cost, stock compensation and diluted earnings','Revenue growth can coexist with declining value per share.'],
+        ['Valuation compression','Growth required to clear the SPY assumption','Use the lower-multiples case even if products win.']
+      ]))}`;
+  }
+  function chain(){
+    const lanes=[
+      ['People and payments','Finance and IT buy email protection, identity checks and approvals against convincing impersonation.','Microsoft, Proofpoint, Okta','Per mailbox or identity. Generic classification is easy for a lab to bundle. Approval records and identity permissions are harder to move.'],
+      ['Network perimeter','Branch and factory teams renew firewalls, secure remote access and support.','Fortinet, Palo Alto, Cisco, Zscaler','Appliances, subscriptions and support. Equipment replacement is cyclical. Cloud access can displace branch spending.'],
+      ['Internet availability','Retailers, media and banks buy delivery, distributed denial-of-service (DDoS) protection, bot management, DNS and application firewalls.','Cloudflare, Akamai, F5, AWS Shield, Azure DDoS, Cloud Armor','Traffic, capacity and service commitments. A lab can improve classification. Network reach and uptime obligations still cost money.'],
+      ['Identity and privilege','IT governs employees, customers, machines and increasingly agents acting for them.','Microsoft Entra, Okta/Auth0, Palo Alto/CyberArk','Seat and identity subscriptions. More agents increase demand only if vendors can charge per identity or action.'],
+      ['Code and AI applications','Developers buy code review. Risk teams govern what internal AI tools may access and which data may leave.','OpenAI, Anthropic, Cisco, Palo Alto, cloud platforms','Code suggestions face the highest lab risk. Cross-model policies and independent audit records have better renewal prospects.'],
+      ['Cloud workloads and data','Cloud providers secure shared infrastructure, sell tenant controls and distribute third-party tools. Customers retain responsibility for access, data and configuration according to service.','AWS, Azure, Google Cloud, Wiz, independent platforms','Metered consumption, subscriptions and marketplaces. A cloud can subsidize native protection through compute sales.'],
+      ['Detection and response','Security teams buy endpoint monitoring, event storage, investigation and managed response.','CrowdStrike, SentinelOne, Microsoft, Cortex, Cisco/Splunk, Google/Mandiant','Per device, data volume or service contract. Summaries commoditize first. Deployment history and response authority last longer.'],
+      ['Recovery and assurance','Operations teams pay for recoverable data, restoration, audit evidence and external response help.','Rubrik, cloud backup, Unit 42, Mandiant, service firms','Recurring capacity plus incident fees. Test restoration outcomes and renewal economics against native backup.'],
+      ['Cryptographic trust','Banks, health systems and governments pay to inventory encryption, replace aging hardware, manage certificates and validate suppliers.','DigiCert, IBM, Cisco, Palo Alto, F5, cloud key services','Consulting and refreshes arrive in waves. Certificate management and policy assurance can recur. Open standards limit algorithm royalties.']
+    ];
+    return section('Follow a customer dollar',`<p>A retailer can buy cloud hosting, an independent edge service, employee identity and recovery from four suppliers. The cloud may also resell those products. Adding the marketplace bill to vendor sales counts the same purchase twice. The baskets use issuer equity values and make no sector revenue-share claim.</p>`+table(['Budget','What the customer buys','Suppliers','Economics and lab risk'],lanes)+cite('fraud','email','lab','partners'))+
+      section('Three clouds compete for the same renewal',`<p>${company('MSFT')} ties Azure to employee identity, Windows and Microsoft 365. ${company('AMZN')} can bundle protection with AWS usage and distribute independent vendors. ${company('GOOGL')} combines cloud infrastructure, incident response and Wiz. Google Cloud Storage (GCS) is one service inside Google Cloud. All three need security internally and sell it to tenants.</p><p>The best opening for an independent platform is a regulated company spanning multiple clouds. The weakest is a single-cloud customer whose existing contract already covers its needs. Compare named deployments in ${go('companies','Companies & customers')}.</p>`)+
+      section('Post-quantum security has two buying cycles',`<p><b>Confidentiality comes first for long-lived records.</b> Information collected today may retain value long enough for future decryption to matter. Migration takes years. NIST standardized ML-KEM for key establishment and ML-DSA and SLH-DSA for signatures. The timing of a capable quantum computer remains uncertain.</p>
+      <p><b>Trust replacement can last longer.</b> Signing systems, device fleets, certificates and supplier approvals move on different schedules. Inventory and consulting can generate early project fees. Hardware refreshes can pull demand forward. Automated renewals and ongoing evidence of compliance offer a recurring opportunity.</p>
+      <p><b>Who captures the savings?</b> Cloud and browser vendors can include upgrades in existing services. That benefits customers and can preserve retention. Count separate upside only where paid migration, higher renewal prices or replacement orders appear. DigiCert’s lifecycle growth includes ordinary certificate automation, so attributing all of it to quantum would overstate demand.</p>
+      <p>${go('funds','Test the quantum-only scenario')} to isolate the incremental migration assumption. The base case assigns zero explicit quantum premium. The December 2 policy update and the profit needed to support the repricing are in the thesis.</p>${cite('standards','transition','trust','cert')}`);
+  }
+  function companies(issuer){
+    const group=(title,list)=>section(title,list.map(p=>`<details ${issuer===p.ticker?'open':''}><summary><b>${p.ticker}</b> &nbsp; ${esc(p.name)}</summary>
+      ${[['Reported business mix','financial'],['Existing franchise','legacy'],['Customer evidence','customer'],['AI exposure','ai'],['Post-quantum exposure','pq'],['Why customers stay','moat'],['Structural risk','risk'],['What to monitor','watch']].map(([k,f])=>'<p><b>'+k+'</b> · '+esc(p[f])+'</p>').join('')}
+      ${['CRWD','ZS'].includes(p.ticker)?'<p><b>Pending transaction.</b> CrowdStrike agreed to acquire Zscaler. Zscaler withdrew guidance. '+go('ledger','Review the close and break cases →')+'</p>':''}
+      ${tests[p.ticker]?'<p><b>Evidence to watch</b> · '+tests[p.ticker]+' '+go('ledger','Filing audit →')+'</p>':''}
+      <div class="cy-links">${p.sources.map(link).join('')}</div></details>`).join(''));
+    const selected=profiles.find(p=>p.ticker===issuer);
+    return '<p>Each profile links to filings and named deployments. Customer examples establish a relationship at the cited date. Contract size, current status and customer rankings often remain private. Product families can span reporting segments. Moats, risks and monitoring priorities are investment judgments.</p>'+
+      (selected?group('Selected company',[selected]):'')+
+      group('Specialists and network operators',profiles.filter(p=>inputs[p.ticker]&&p!==selected))+
+      group('Cloud and diversified suppliers',profiles.filter(p=>!inputs[p.ticker]&&p!==selected));
+  }
+  const field=(key,label,value,min,max,step=1,ticker='')=>`<label><span class="${ticker?'cy-sr':''}">${label}</span><input type="number" data-cy="${key}" data-ticker="${ticker}" value="${value}" min="${min}" max="${max}" step="${step}" required></label>`;
+  const controls=withCases=>`<div class="cy-controls">${withCases?'<label>Five-year scenario<select data-cy="scenario">'+Object.entries(cases).map(([k,v])=>'<option value="'+k+'" '+(k===state.scenario?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+field('amount','Example size ($)',state.amount,1,1e10):''}
+    ${field('hurdle','SPY return (%)',state.hurdle,0,25,.1)}${field('premium','Extra hurdle (pts)',state.premium,0,15,.1)}
+    <button type="button" data-cy-reset>Reset model</button></div>`;
+  const quoteLink=t=>link([t+' history','https://www.nasdaq.com/market-activity/stocks/'+t.toLowerCase()+'/historical']);
+  const amountB=m=>bn(m/1000);
+  const funds=['market','forward','equal'];
+  const fundNames=['Market now','Forward · DCF','Equal weight'];
+  const spy=()=>1+state.hurdle/100;
+  // Allocate rounding remainders once so displayed weights and dollars reconcile.
+  function apportion(weights,total){
+    const exact=weights.map(w=>w*total);
+    const parts=exact.map(Math.floor);
+    const remaining=total-parts.reduce((a,b)=>a+b,0);
+    const order=exact.map((x,i)=>({i,fraction:x-parts[i]})).sort((a,b)=>b.fraction-a.fraction);
+    for(const item of order.slice(0,remaining))parts[item.i]++;
+    return parts;
+  }
+  function incrementalRows(rows){
+    const sorted=[...rows].sort((a,b)=>b.market-a.market);
+    const screened=sum(sorted,r=>r.pass?r.forward:0);
+    const result=sorted.map(r=>({ticker:r.ticker,market:r.market,forward:r.forward,screen:r.pass?r.forward:0}));
+    result.push({ticker:'SPY',market:0,forward:0,screen:Math.max(0,1-screened)});
+    for(const key of ['market','forward','screen']){
+      const weights=result.map(r=>r[key]);
+      const amounts=apportion(weights,state.amount);
+      const hundredths=apportion(weights,10000);
+      result.forEach((r,i)=>{
+        r[key+'Amount']=amounts[i];
+        r[key+'Pct']=hundredths[i]/100;
+      });
+    }
+    return result;
+  }
+  function allocationView(rows){
+    const money=cash(state.amount);
+    const positions=incrementalRows(rows);
+    const spyRow=positions.at(-1);
+    const cell=(r,key)=>`<div class="cy-slice ${key}"><b>${num(r[key+'Pct'],2)}%</b><span>${cash(r[key+'Amount'])}</span><i style="width:${100*r[key]}%"></i></div>`;
+    const line=r=>`<tr><th scope="row">${r.ticker==='SPY'?'SPY':company(r.ticker)}</th><td>${cell(r,'market')}</td><td>${cell(r,'forward')}</td><td>${signed(100*(r.forward-r.market))}</td><td>${cell(r,'screen')}</td></tr>`;
+    const total='<td><b>100.00%</b> '+money+'</td>';
+    const cibr=rows.map(r=>[r.ticker,num(filings[r.ticker].cibr,2)+'%',cash(state.amount*filings[r.ticker].cibr/100)]);
+    const other=1-sum(rows,r=>filings[r.ticker].cibr)/100;
+    return `<div class="cy-panel cy-allocation"><h2>Illustrative portfolios · ${money}</h2>
+      <p>Each column uses the same hypothetical ${money}. Market weights follow capitalization. Forward weights follow discounted cash flow. The final column applies the valuation thresholds and assigns the residual to SPY. The difference in percentage points compares Forward with Market.</p>
+      <div class="cy-scroll" tabindex="0"><table aria-label="Alternative allocations of new money"><thead><tr><th>Holding</th><th>Market basket<small>Market cap</small></th><th>Forward basket<small>Forward valuation</small></th><th>Δ pts</th><th>Price screen<small>Entry prices applied</small></th></tr></thead>
+      <tbody>${positions.map(line).join('')}</tbody><tfoot><tr><th>Total</th>${total}${total}<td>0.0</td>${total}</tr></tfoot></table></div>
+      <p>The screen assigns ${cash(state.amount-spyRow.screenAmount)} to the ten stocks and ${cash(spyRow.screenAmount)} to SPY. ${go('model','Edit the assumptions →')}</p>
+      <details><summary>Actual ETF comparison · ${money} in First Trust CIBR</summary>
+      <p>The Market basket above weights the ten selected U.S. companies by December 3 market cap. First Trust held 45 securities on December 2. Here is the same investment at its published weights.</p>
+      ${table(['CIBR holding','Fund weight','Illustrative dollars'],[...cibr,['Other holdings and residual',num(other*100,2)+'%',cash(state.amount*other)],['Total','100.00%',money]])}${cite('cibr')}</details>
+      <p class="cy-small">Illustrative allocations at the December 3, 2026 snapshot. Dollar and percentage rounding reconcile independently. ${new URLSearchParams(location.hash.split('?')[1]).get('tab')==='funds'?'':go('funds','Change the illustration and compare returns →')}</p></div>`;
+  }
+
+  function decision(rows){
+    const eligible=rows.filter(r=>r.pass);
+    const strongest=[...rows].sort((a,b)=>b.ceiling/b.price-a.ceiling/a.price)[0];
+    return section('Does the price leave room for a return?',`
+      <p><b>${eligible.length} of ten companies clear both tests.</b> The screen requires the price to be at or below discounted cash-flow value and the five-year earnings model to clear ${pct(hurdle()-1)} annually. The latter includes an illustrative ${num(state.premium)}-point sector premium above the assumed SPY return. Both thresholds are editable.</p>
+      <p>${company(strongest.ticker)} has the highest modeled ceiling relative to its price. Its snapshot price is ${dollars(strongest.price)} and the lower of the two valuation limits is ${dollars(strongest.ceiling)}. ${tests[strongest.ticker]} ${go('model','Compare all ten →')}</p>`);
+  }
+  function questions(){
+    return section('Questions for practitioners',`<p>Which assumption would you change first? A public example, a counterexample or a different estimate would help test the thesis.</p>
+      <ol><li><b>Who owns the renewal?</b> When a customer already buys Microsoft, AWS or Google Cloud, which independent security products still win a separate budget?</li>
+      <li><b>What can a model lab replace?</b> Which parts of alert review, identity, incident response and recovery will buyers still pay a specialist to run?</li>
+      <li><b>Who gets paid for post-quantum migration?</b> Where do you expect recurring fees, equipment replacement, one-time consulting or a free upgrade?</li>
+      <li><b>Which assumption looks weakest?</b> Pick a company, a missing competitor or a growth or margin estimate. What evidence would change the ranking?</li></ol>
+      <p>${go('chain','Trace the customer budget →')} &nbsp; ${go('companies','Check named deployments →')} &nbsp; ${go('model','Test a different assumption →')}</p>`);
+  }
+  function headline(rows){
+    const results=funds.map(f=>annual(payoff(rows,f,'blend')));
+    return `<div class="cy-lead"><small>INDUSTRY THESIS</small><h2>Security demand can rise while shareholders earn poor returns</h2>
+      <p>The operating thesis favors Palo Alto for enterprise breadth, Microsoft for distribution, Fortinet for profitable equipment renewals and Cloudflare for network reach. The investment test is how much additional profit those advantages can deliver at today’s prices.</p>
+      <p>${go('review','Review assumptions and limitations →')} &nbsp; ${go('funds','Compare portfolios →')}</p></div>
+      <div class="cy-grid">${results.map((v,i)=>card(fundNames[i],pct(v)+' / yr',bp(v-state.hurdle/100)+' vs assumed SPY')).join('')}</div>
+      <p>Modeled annual returns through December 2031, calculated from expected ending wealth. Market weights ten U.S. specialists by capitalization. Forward uses discounted cash flows. Equal weight assigns 10% to each. The earnings scenarios and their probabilities are estimates. The price snapshot stays fixed.</p>`+questions()+decision(rows)+eventBridge(rows)+dealNote(rows);
+  }
+  function eventBridge(rows){
+    const now=sum(rows,r=>r.cap),then=sum(rows,r=>filings[r.ticker].prior*filings[r.ticker].shares);
+    const change=now-then,profit=change*spy()**5/30;
+    const uplift=sum(rows,r=>r.values.quantum-r.values.base)/spy()**5;
+    return section('What would justify the one-day repricing?',`
+      <p>On December 2 the NSA urged organizations responsible for National Security Systems to accelerate migration. Eight technology companies backed the transition. Those announcements establish urgency for buyers. Contract awards, pricing and renewal data will determine who earns the profit.</p>
+      <div class="cy-grid">${card('Dec 2 close',amountB(then),'Same filed share counts')}${card('Dec 3 · 9:18 a.m. CT',amountB(now),signed((now/then-1)*100)+'% intraday')}${card('Equity value added',amountB(change),'Across ten selected issuers')}</div>
+      <p>If recurring earnings alone had to justify the entire move, a 30× exit P/E and ${pct(spy()-1)} hurdle require <b>${amountB(profit)} of extra annual net profit in 2031</b>. At a 25% margin that takes ${amountB(profit/.25)} of additional annual sales. At $100,000 of incremental annual sales per contract, that is roughly ${num(profit/.25*10,0)} recurring contract equivalents across the group. This illustrative unit price has no disclosed customer-count basis. One-time consulting fees deserve a finite cash-flow value. Higher multiples, unrelated news and reduced perceived risk can also move prices.</p>
+      <p>The paid-migration sensitivity adds ${amountB(uplift)} of implied present equity value over base at the SPY discount rate, or ${pct(uplift/change)} of the move. This is a scale comparison. The price window cannot identify causation. The modeled lift assumes recurring sales persist and retain the full exit multiple, a favorable assumption.</p>
+      ${cite('nsa','joint','standards','trust')}`);
+  }
+  function dealNote(rows){
+    const c=rows.find(r=>r.ticker==='CRWD'),z=rows.find(r=>r.ticker==='ZS'),implied=exchange*c.price;
+    return section('CrowdStrike and Zscaler are one linked exposure',`
+      <p>The announced stock transaction offers 1.135 CRWD shares per ZS share, subject to an issuance limit, shareholder approval and regulatory conditions. At the snapshot that implies ${dollars(implied)} against ${dollars(z.price)}, a ${pct(implied/z.price-1)} gross spread before time, costs or failure risk. Management expected closing in the second half of CrowdStrike FY2028. Zscaler withdrew guidance.</p>
+      <p>The pair represents ${pct(c.market+z.market)} of Market and ${pct(c.forward+z.forward)} of Forward. A close pools the two equity values once, then allocates ${pct(crShare)} to current CRWD shares and ${pct(1-crShare)} to current ZS shares using filed basic counts. The announcement estimates 84.1% and 15.9% on its transaction basis. Options, awards, the issuance cap and subsequent changes can alter that split.</p>
+      <p>The model assumes ${state.close}% completion, with no net synergy credit. Failure restores standalone values. The integration stress destroys 15% of combined equity. The spread is unannualized. The model omits conditional termination fees, deal timing and temporary break-price dislocations.</p>
+      ${table(['Claim today','Close · 2031/share','Break · 2031/share','Integration stress'],[c,z].map(r=>[company(r.ticker),...['close','break','integration'].map(k=>dollars(r.values[k]/filings[r.ticker].shares))]))}
+      ${cite('deal','conditions')}${source('ZS',1,'Guidance withdrawal')}`);
+  }
+  function review(rows){
+    const overlap=sum(rows,r=>filings[r.ticker].cibr)/100;
+    return section('What changed after the model review',`
+      <p>An earlier version used the same earnings forecasts to weight and score the portfolio. That guaranteed a modeled advantage of 122 basis points in that run. Equal weighting still beat it by about 225 basis points a year. The revised model uses cash flows to set weights and a separate earnings model to compare outcomes.</p>
+      ${table(['Finding','Correction in this run'],[
+        ['Critical · circular scoring','Size Forward from operating cash flows. Score all portfolios with a separate earnings model. Compare equal weight and keep the same initial weights in every stress.'],
+        ['Critical · pending transaction','Model close, break and integration damage. Show the combined CRWD/ZS exposure. Remove withdrawn ZS guidance.'],
+        ['High · share counts and seasonality','Use dated SEC share counts, trailing sales and company outlooks. F5 annualized Q4 overstated full-year sales by 7.4%.'],
+        ['High · compensation and capital needs','Show reported operating margins, cash after investment and stock compensation, debt, reinvestment and the share of DCF from terminal value.'],
+        ['High · missing catalyst','Quantify the December repricing and the recurring earnings needed to justify it. Require paid migration evidence.'],
+        ['High · no absolute decision','Publish per-share ceilings, downside dollars, SPY opportunity cost and measurable reopening conditions.'],
+        ['Scope · selected universe','Publish CIBR overlap and omitted competitors. Keep cloud suppliers in the operating analysis.']
+      ])}
+      <details><summary>Why the first model always favored Forward</summary><p>Let x be each stock’s expected terminal dollars per dollar invested and w its market weight. The original Forward weight was proportional to w × x. Market earns the weighted mean of x. Forward earns the weighted mean of x² divided by the weighted mean of x. The difference equals weighted variance divided by the mean. With positive payoffs it can only favor Forward or tie.</p></details>`)+
+      section('Reproduce the change in the conclusion',table(['Annualized expected wealth','Market','Forward','Equal'],[
+        ['Original · vendor caps and 4× quarter',...legacy(false,false)],
+        ['Only change to SEC basic shares',...legacy(true,false)],
+        ['Also replace 4× quarter with trailing sales',...legacy(true,true)],
+        ['Revised earnings and transactions · old sizing rule',...circularCheck(rows)],
+        ['Revised · DCF sizing',...funds.map(f=>pct(annual(payoff(rows,f,'blend'))))]
+      ])+`<p>Rows 1–3 replay the frozen original assumptions, including its 25/50/25 probabilities. Row 3 is a diagnostic. Row 4 switches to fiscal guidance, the acquisition adjustments, Akamai’s ramp and current edits together. It retains circular sizing to isolate the effect of changing the weighting method in row 5. Both revised methods share underlying business evidence and analyst judgment. Only future realized returns can validate them.</p>`)+
+      section('How representative is this basket?',`<p>First Trust reported 45 holdings excluding cash on December 2. The ten companies represented ${pct(overlap)} of CIBR. Its other holdings include Broadcom and Cisco. The custom Market basket puts ${pct(rows[0].market)} in PANW versus 8.28% in CIBR. Treat this as a concentrated U.S. specialist comparison. A full CIBR return forecast would require modeling the remaining holdings.</p>
+      <p>The covered companies include delivery, infrastructure and compute sales. The model values whole stocks. Microsoft, Amazon, Alphabet, Cisco and IBM have material unrelated businesses. Netskope, SailPoint and Qualys remain outside this ten-name sample. The announced Proofpoint purchase of Varonis illustrates further consolidation. Expanding coverage could change the ranking.</p>${cite('cibr','bug','vrns')}`)+
+      section('Process for the next decision',`<ol><li>Freeze the quote timestamp, filed shares, dilution bridge and corporate actions. Resolve pending deals before interpreting portfolio concentration.</li>
+      <li>Record new versus renewed contracts, migration fees, product mix and revenue per protected workload. Treat named customer announcements as deployment evidence. Require a second reporting period before extrapolating paid adoption.</li>
+      <li>Reconcile guidance, recurring growth, operating margins, cash reinvestment and compensation. Compare DCF, exit earnings and the growth implied by price. Explain every estimate revision.</li>
+      <li>Keep the December 3 launch weights as a paper portfolio. At the next review compare corporate-action-adjusted wealth including distributions against equal weight, SPY and CIBR over the same dates. Attribute returns to weights, profit revisions and multiples. Record misses before resetting assumptions.</li></ol>
+      <p>This is a dated review. Inputs reset on reload. No realized performance history exists for these new baskets. Open items include fully diluted merger consideration, post-quarter financing balances, organic product revenue and the share of migration spending that becomes recurring profit.</p>`)+
+      section('Reopening tests · analyst thresholds',table(['Company','Evidence required'],rows.map(r=>[company(r.ticker),tests[r.ticker]])));
+  }
+  function circularCheck(rows){
+    const total=sum(rows,r=>r.values.blend);
+    return [payoff(rows,'market','blend'),sum(rows,r=>r.values.blend/total*r.values.blend/r.cap),payoff(rows,'equal','blend')].map(x=>pct(annual(x)));
+  }
+  function fundResults(rows){
+    const {amount,scenario}=state;
+    const market=payoff(rows,'market',scenario),forward=payoff(rows,'forward',scenario);
+    const frozen=sum(rows,r=>launch.find(old=>old.ticker===r.ticker).forward*r.values[scenario]/r.cap);
+    const worst=Object.keys(cases).reduce((a,b)=>{
+      const gap=k=>annual(payoff(rows,'forward',k))-annual(payoff(rows,'market',k));
+      return gap(a)<gap(b)?a:b;
+    });
+    const benchmark=spy()**5;
+    const ranked=[...rows].sort((a,b)=>b.market-a.market);
+    const stat=(name,x)=>card(name,pct(annual(x))+' / yr',cash(amount*x)+' · '+bp(annual(x)-state.hurdle/100)+' vs SPY');
+    const contributors=rows.map(r=>({ticker:r.ticker,delta:amount*(r.forward-r.market)*(r.values[scenario]/r.cap-market)})).sort((a,b)=>b.delta-a.delta);
+    const concentration=f=>top(rows,f).map(r=>r.ticker).join(' / ')+' · '+pct(sum(top(rows,f),r=>r[f]));
+    return allocationView(rows)+`<div aria-live="polite"><div class="cy-grid">${funds.map((f,i)=>stat(fundNames[i],payoff(rows,f,scenario))).join('')}</div>
+      <p><b>${cases[scenario]}.</b> Forward finishes ${cash(Math.abs(forward-market)*amount)} ${forward>=market?'ahead of':'behind'} Market, ${bp(annual(forward)-annual(market))} annually. The ${pct(state.hurdle/100)} SPY assumption produces ${cash(amount*benchmark)}. Forward finishes ${cash(Math.abs(forward-benchmark)*amount)} ${forward>=benchmark?'above':'below'} that alternative.</p></div>
+      ${section('Valuation and concentration',table(['Issuer','Market cap','CIBR weight','Forward tilt','Stock CAGR'],ranked.map(r=>[company(r.ticker),amountB(r.cap),num(filings[r.ticker].cibr,2)+'%',signed(100*(r.forward-r.market))+' pts',pct(annual(r.values[scenario]/r.cap))]))+
+      `<p>Top three Market · ${concentration('market')}<br>Top three Forward · ${concentration('forward')}<br>Active share · ${pct(sum(rows,r=>Math.abs(r.forward-r.market))/2)}. Rounded weights may differ from totals. CRWD and ZS are linked by a pending deal.</p>
+      <p>Largest relative contributor · ${contributors[0].ticker} (${cash(contributors[0].delta)}). Largest drag · ${contributors.at(-1).ticker} (${cash(contributors.at(-1).delta)}). Each contribution equals the change in weight times the stock’s payoff relative to Market times starting capital.</p>${cite('cibr')}`)}
+      ${section('Hold the weights fixed and change the outcome',table(['Scenario','Market CAGR','Forward CAGR','Equal CAGR','Forward gap vs Market','Market end','Forward end'],Object.entries(cases).map(([k,label])=>{
+        const a=payoff(rows,'market',k),b=payoff(rows,'forward',k);
+        return [label,pct(annual(a)),pct(annual(b)),pct(annual(payoff(rows,'equal',k))),bp(annual(b)-annual(a)),cash(amount*a),cash(amount*b)];
+      }))+scenarioNotes())}
+      ${section('Risk and opportunity cost',table(['Measure',...fundNames],[
+        ['CAGR of expected wealth',...funds.map(f=>pct(annual(payoff(rows,f,'blend'))))],
+        ['Mean of scenario CAGRs',...funds.map(f=>pct(branchAverage(rows,f,annual)))],
+        ['Bear case · five-year gain or loss',...funds.map(f=>cash(amount*(payoff(rows,f,'bear')-1)))],
+        ['Expected dollars vs SPY',...funds.map(f=>cash(amount*(payoff(rows,f,'blend')-benchmark)))],
+        ['Scenario weight clearing SPY',...funds.map(f=>pct(branchAverage(rows,f,x=>Number(x>benchmark))))],
+        ['Effective names by ticker',...funds.map(f=>num(1/sum(rows,r=>r[f]**2)))]
+      ])+`<p>The first row compounds the average ending dollars. The second averages the six individual annualized returns across three operating cases and two transaction outcomes. The SPY test uses the same six branches. Each operating case assumes the same completion probability. Scenario weights reflect judgment and ignore variation within each case. Bear loss measures ending wealth. Intra-period drawdowns could be larger. Effective names equal the inverse sum of squared weights and ignore correlation.</p>
+      <p>Fractional buy-and-hold positions through December 2031. The model assumes zero specialist distributions, no fees, taxes or rebalancing. SPY uses an assumed reinvested total return. These are hypothetical baskets. ${go('model','Edit assumptions and see entry prices →')}</p>`)}
+      ${section('Frozen launch portfolio · December 3',`<p>Holding the original revised DCF weights fixed under the selected earnings scenario gives ${pct(annual(frozen))} annually versus ${pct(annual(forward))} with the current DCF inputs. The weakest Forward spread versus Market under current assumptions is ${bp(annual(payoff(rows,'forward',worst))-annual(payoff(rows,'market',worst)))} in “${cases[worst]}”.</p>
+      <details><summary>Launch weights and fractional shares at the selected example size</summary>${table(['Issuer','Launch price','Market weight','Market shares','Forward weight','Forward shares'],launch.map(r=>[r.ticker,'$'+num(r.price,3),pct(r.market),num(amount*r.market/r.price,4),pct(r.forward),num(amount*r.forward/r.price,4)]))}</details>`)}
+      ${decision(rows)}`;
+  }
+  function scenarioNotes(){
+    return `<p>Expected wealth blends ${state.bear}% bundling, ${100-state.bear-state.bull}% base and ${state.bull}% paid adoption. Bundling cuts annual growth by 3–9 points, margin by 5 points and P/E by 25%. Paid adoption adds four growth points plus the migration lift, three margin points and 15% to P/E. The changes apply after each revenue anchor, including after 2028 for Akamai.</p>
+      <p>Other rows are one-off tests around base. Migration adds only the stated growth lift. Leaders gives PANW, CRWD and NET six extra growth points, three margin points and 20% higher multiples, while peers lose three growth and two margin points. Close and break isolate ownership. Integration forces a close with a 15% value haircut. Extra issuance adds 2% yearly shares for uncompensated dilution beyond modeled payroll. Flat margins capitalize current operating margins after 22% tax, flooring losses at zero. That extreme test gives operating loss-makers zero standalone value before allocating merger claims.</p>`;
+  }
+  function valuationResults(rows){
+    const ordered=[...rows].sort((a,b)=>b.ceiling/b.price-a.ceiling/a.price);
+    return decision(rows)+section('Entry prices · highest coverage first',table(['Issuer','Snapshot','DCF / share','Earnings limit','Lower ceiling','Ceiling vs price','Expected CAGR','Screen'],ordered.map(r=>[
+      company(r.ticker),dollars(r.price),dollars(r.dcfPrice),dollars(r.entry),dollars(r.ceiling),signed(100*(r.ceiling/r.price-1))+'%',pct(annual(r.values.blend/r.cap)),r.pass?'Review':'Wait'
+    ]))+`<p>The two methods can disagree substantially. The earnings model lets a high exit multiple persist. DCF forces growth to slow and charges for reinvestment. Wide gaps between the two methods make precise entry prices unreliable. At launch, PANW was about $86 under DCF versus $227 under exit earnings. NET was about $41 versus $153. The earnings limit discounts expected 2031 equity per current share at ${pct(hurdle()-1)}. DCF discounts operating cash at ${num(state.rate)}%. The lower value is the maximum price passing both tests, assuming forecasts hold. These estimates can move materially with the inputs. ${go('funds','Compare updated portfolios →')}</p>`)+
+    section('Reverse the price into a growth requirement',table(['Issuer','Base growth','Required growth','2031 sales','2031 net income','Exit P/E','Base margin','YTD operating margin'],rows.map(r=>[
+      company(r.ticker),num(r.growth)+'%',pct(r.required),amountB(r.sales),amountB(r.sales*r.margin/100),num(r.multiple)+'×',num(r.margin)+'%',pct(filings[r.ticker].op/filings[r.ticker].ytd)
+    ]))+`<p>Required growth solves for the annual sales growth needed after the anchor to earn ${pct(hurdle()-1)} at the base net margin and P/E. This diagnostic treats CRWD and ZS independently so each has one unknown. The entry table above incorporates deal probability. Akamai’s required growth starts in 2029. Operating margins precede interest and tax. The required net margins are more demanding than a direct comparison suggests.</p>`)+
+    section('DCF audit · USD billions',table(['Issuer','Growth','Mature EBIT','Sales / capital','PV years 1–10','PV beyond','Net cash','Terminal / EV','Forward'],rows.map(r=>{
+      const [g,m,e]=operatingInputs(r.ticker),d=r.dcf;
+      return [company(r.ticker),g+'%',m+'%',num(e)+'×',amountB(d.interim),amountB(d.terminal),amountB(d.net),(d.interim+d.terminal>0?pct(d.terminal/(d.interim+d.terminal)):'EV ≤ 0'),pct(r.forward)];
+    }))+`<p>Enterprise values above precede the deal allocation. A terminal share above 100% means the explicit period consumes cash in present value. Negative standalone equity is floored at zero. Expand any issuer to audit the ten annual cash flows and discount sensitivity.</p>`+
+      rows.map(r=>{
+        const d=r.dcf,t=r.ticker;
+        return `<details><summary>${t} · cash flows and assumptions</summary><p>${rationale[t]} ${tests[t]}</p>`+
+          table(['Year','Sales $M','EBIT margin','Free cash $M','Discounted $M'],d.years.map(y=>[2026+y.year,num(y.sales),pct(y.margin),num(y.cash),num(y.pv)]))+
+          '<p>Standalone value per current share before the CRWD/ZS exchange. Rows vary the discount rate. Columns vary perpetual growth.</p>'+
+          table(['Rate',...[-1,0,1].map(n=>num(state.terminal+n)+'% growth')],[-1,0,1].map(n=>[num(state.rate+n)+'%',...[-1,0,1].map(k=>dollars(cashModel(t,(state.rate+n)/100,(state.terminal+k)/100).equity/filings[t].shares))]))+'</details>';
+      }).join(''))+dealNote(rows)+section('Scenario definitions',scenarioNotes());
+  }
+  function model(rows){
+    return `<details><summary>Model portfolios · ${cash(state.amount)} · compare weights and dollars</summary><div data-cy-allocation>${allocationView(rows)}</div></details>`+
+      controls(false)+section('Portfolio sizing and scenario probabilities',`<div class="cy-controls">
+      ${field('rate','DCF discount (%)',state.rate,8,16,.1)}${field('terminal','Perpetual growth (%)',state.terminal,1,5,.1)}
+      ${field('bear','Bear probability (%)',state.bear,0,100)}${field('bull','Bull probability (%)',state.bull,0,100)}
+      ${field('close','CRWD / ZS close (%)',state.close,0,100)}</div>
+      <p>Base gets the remaining probability. Operating assumptions, the DCF discount rate, perpetual growth and deal probability change Forward weights. Earnings edits affect modeled returns and entry prices. Changes last until reload.</p>`)+
+      section('Ten-year DCF assumptions · set Forward weights',table(['Issuer','Initial growth %','Mature EBIT margin %','Sales / capital'],rows.map(r=>{
+        const t=r.ticker,[g,m,e]=operatingInputs(t);
+        return [company(t),field('dg',t+' DCF growth',g,0,45,.1,t),field('dm',t+' mature margin',m,5,50,.1,t),field('eff',t+' sales per invested dollar',e,1,6,.1,t)];
+      }))+'<p>These inputs control how fast sales grow, how much operating profit remains after employee compensation and how much investment growth consumes. The starting calendar sales estimate stays fixed when you edit growth.</p>')+
+      section('Five-year earnings assumptions',table(['Issuer','Sales growth %','Net margin %','Exit P/E','Bundle cut · pts','Migration lift · pts'],rows.map(r=>[company(r.ticker),field('g',r.ticker+' growth',r.growth,-30,60,.1,r.ticker),field('m',r.ticker+' margin',r.margin,6,60,.1,r.ticker),field('pe',r.ticker+' P/E',r.multiple,5,90,.1,r.ticker),'−'+r.cut,'+'+r.lift]))+
+        '<p>The comparison retains the original long-run earnings assumptions to isolate changes to the evidence and portfolio design. These are demanding scenarios. Several loss-making businesses must achieve substantial profitability even in the bundling case. The flat-margin test shows the dependence on that turnaround.</p>')+
+      '<div data-cy-output>'+valuationResults(rows)+'</div>'+methods();
+  }
+  function methods(){
+    return section('Two ways to value the same dollar',`
+      <p><b>Portfolio sizing.</b> Forecast ten years of free cash flow to the firm. Backcast or roll the fiscal sales anchor to December 2026 at each original DCF growth rate. Hold growth for five years, then fade linearly to perpetual growth by year ten. Move from the latest fiscal year-to-date operating margin to the assumed mature margin by year seven. Use 22% tax on positive operating profit and give losses no immediate tax credit. Deduct incremental sales divided by sales per dollar of invested capital for net reinvestment.</p>
+      <p>Year 11 cash equals after-tax operating profit × (1 − perpetual growth / 15% mature return on new capital). Divide by discount rate less growth and discount ten years. Add explicit cash-flow present value and reported liquid investments less financial debt. Apply acquisition ownership adjustments. Divide each equity value by total equity value for Forward weights.</p>
+      <p><b>Return test.</b> Grow each fiscal revenue anchor to December 2031 using the exact month offset. Apply the assumed after-tax margin including employee equity cost, then the exit P/E. The market snapshot precedes calendar year-end by roughly four weeks. We approximate that interval as five years. Earnings already reflect financing economics, so this method adds no separate cash balance. Aggregate terminal dollars at fixed initial weights before annualizing.</p>
+      <p><b>Shared limitations.</b> Both methods use the same fiscal evidence and deal assumptions. Changing the earnings model alone cannot move DCF weights. A common analyst can still bias both. Margin targets, growth, reinvestment efficiency, 15% terminal return, exit multiples, tax rate and probabilities are assumptions. The model holds shares flat apart from specified deals, treating ordinary equity compensation as a continuing expense. Capitalized awards, convertibles, warrants, future issuance, tax assets, leases and minority interests require a fuller diluted analysis before a trade.</p>`);
+  }
+  function ledger(rows){
+    return section('Reconcile prices to filed shares',`<p>December 3, 2026 · 09:18:41–43 Central. The original U.S. equity quote snapshot supplies prices and prior closes. Each cap below uses all basic shares on the latest available filing cover, priced at the listed class. The cover dates vary. Buybacks, fresh issuance and different share conventions can explain deviations from the original provider. History links provide daily context. The intraday marks are frozen.</p>`+
+      table(['SEC cover','As of 2026','Shares M','Dec 2','Dec 3','Provider cap','Filed basis','CIBR Dec 2'],rows.map(r=>{
+        const f=filings[r.ticker];
+        return [source(r.ticker,0,r.ticker),f.asOf,num(f.shares,3),dollars(f.prior),'$'+num(r.price,r.ticker==='S'?3:2),bn(r.oldCap),amountB(r.cap),num(f.cibr,2)+'%'];
+      }))+`<p>Total · ${bn(sum(rows,r=>r.oldCap))} on the original feed and ${amountB(sum(rows,r=>r.cap))} using SEC counts. PANW reports rounded millions. S uses the older August cover pending a newer filing.</p><div class="cy-links">${rows.map(r=>quoteLink(r.ticker)).join('')}</div>${cite('cibr')}`)+
+      section('Build the sales anchor · USD millions',table(['Annual filing','Prior FY','Current YTD','Prior YTD','Trailing 12m','Outlook or fallback','Model anchor'],rows.map(r=>{
+        const t=r.ticker,f=filings[t];
+        return [link([t,profiles.find(p=>p.ticker===t).sources[0][1]]),num(f.fy),source(t,0,num(f.ytd)),f.months===12?'Full FY':num(f.last),num(ltm(f)),source(t,1,f.range),num(f.guide??ltm(f))];
+      }))+`<p>Trailing sales equal the last fiscal year plus current year-to-date sales less the comparable prior period. F5 has a full year. Use the company outlook midpoint where available. Zscaler uses trailing sales following its withdrawal. PANW’s FY27 guide includes acquired operations, so extrapolating the reported 39% quarter growth as organic would overstate demand.</p>
+      <p>Akamai guides to 17–22% constant-currency growth in 2027 and over $7B of 2028 sales. The earnings model uses 17% then 15%, reaching ${amountB(filings.AKAM.guide*1.17*1.15)} in 2028 before the editable growth rate begins. That discount reflects execution and currency risk. Much of the upside depends on cloud infrastructure. F5’s anchor applies the midpoint of 8–9% growth to the full year.</p>`)+
+      section('Cash conversion and compensation · USD millions',table(['Filing','Period to 2026','Op. margin','CFO','Investment','SBC','SBC / sales','Cash less both','Liquid assets','Debt'],rows.map(r=>{
+        const t=r.ticker,f=filings[t];
+        return [source(t,0,t),f.months+'m · '+r.month,pct(f.op/f.ytd),num(f.cfo),num(f.capex),num(f.sbc),pct(f.sbc/f.ytd),num(f.cfo-f.capex-f.sbc),num(f.liquid),num(f.debt)];
+      }))+`<p>Cash less both subtracts cash equipment and separately identified capitalized software spending, then the equity-compensation add-back in operating cash flow. This conservative diagnostic is sensitive to billing seasonality and excludes acquisitions. Fiscal windows differ. The DCF starts from operating income after compensation, so it avoids subtracting this expense twice.</p>
+      <p>Liquid assets approximate cash and reported marketable investments, with F5 limited to cash and SentinelOne limited to cash and short-term investments because long-term investments include private stakes. Debt uses reported financial borrowings at carrying value. Operating leases stay in operating costs. These are filing-date balances. The following events limit precision.</p>`)+
+      section('Transactions that change economic ownership',`
+      <p><b>Palo Alto.</b> The pending Applied Compute agreement specifies $4.5B of stock at a $337.16 reference price, subject to adjustments. The model assumes approximately 13.35M new shares with zero incremental profit credit. Both methods multiply existing holders’ claim by 821 / (821 + 13.35). This conservative case omits acquired upside. The current market basket uses existing shares.</p>
+      <p><b>Akamai.</b> November financing added $2.5B of convertible principal after September, with about $284M spent on net hedges. <b>SentinelOne</b> completed a $1.25B initial convertible issue after July. Planned uses included hedges and roughly $150M of repurchases. Both bridges retain reported balance-sheet dates. Issuance adds proceeds as well as debt. Fees, hedge costs and subsequent buybacks can materially change per-share value. Refresh before sizing.</p>${cite('applied','notes','sentinel','buyback')}`)+dealNote(rows);
+  }
+  function render(){
+    const params=new URLSearchParams(location.hash.split('?')[1]);
+    const tab=Object.hasOwn(tabs,params.get('tab'))?params.get('tab'):'thesis';
+    const rows=calculate();
+    const content={review:()=>review(rows),ledger:()=>ledger(rows),thesis:()=>thesis(rows),chain,companies:()=>companies(params.get('issuer')),funds:()=>controls(true)+'<div data-cy-output>'+fundResults(rows)+'</div>',model:()=>model(rows)};
+    return `<article class="cy-book" data-tab="${tab}"><style>.cy-book{max-width:1200px;margin:0 auto;color:#142c46;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left;min-width:0;overflow-wrap:anywhere}
+.cy-book *{box-sizing:border-box}
+.cy-book h1{font:600 clamp(32px,4vw,48px)/1.1 Georgia,serif;margin:14px 0 4px;letter-spacing:-.025em;color:#142c46}
+.cy-book h2{font:600 23px/1.25 Georgia,serif;margin:0 0 14px;color:#142c46;text-align:left}
+.cy-book p{font-size:16px;line-height:1.58;max-width:94ch;margin:10px 0 15px;text-align:left;color:inherit}
+.cy-book a{color:#075f78;text-decoration:underline;text-underline-offset:3px}
+.cy-book .cy-kicker,.cy-book .cy-sub{color:#496079}
+.cy-book .cy-kicker,.cy-book small,.cy-book .cy-stat span{font:500 14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.01em}
+.cy-book .cy-tabs,.cy-book .cy-links,.cy-book .cy-controls{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:end;margin:18px 0}
+.cy-book .cy-tabs{border-bottom:1px solid #b6c4d2;gap:3px 18px}
+.cy-book .cy-tabs a{font-weight:650;text-decoration:none;padding:9px 0;border-bottom:3px solid transparent;color:#425770}
+.cy-book .cy-tabs a[aria-current]{border-color:#08796e;color:#086b64}
+.cy-book .cy-panel,.cy-book .cy-stat,.cy-book .cy-lead{display:block;background:#fff;border:1px solid #d5dfe6;border-radius:13px;padding:clamp(15px,2vw,25px);margin:16px 0;min-width:0}
+.cy-book .cy-lead{background:#122f47;color:#f3fbff;border:0}
+.cy-book .cy-lead h2{font-size:clamp(24px,3vw,33px);color:white;margin:10px 0}
+.cy-book .cy-lead a,.cy-book .cy-lead small{color:#91e2d5}
+.cy-book .cy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cy-book .cy-stat{margin:0;border-top:3px solid #15796c}
+.cy-book .cy-stat:first-child{border-top-color:#537499}
+.cy-book .cy-stat strong{display:block;font:600 29px/1.4 Georgia,serif;margin:4px 0}
+.cy-book .cy-scroll{max-width:100%;overflow:auto;margin:12px 0}
+.cy-book table{width:100%;min-width:630px;border-collapse:collapse;table-layout:auto;font-size:14px;font-variant-numeric:tabular-nums}
+.cy-book th,.cy-book td{white-space:normal;border:0;border-bottom:1px solid #dee6ec;text-align:left;vertical-align:top;padding:12px 10px;line-height:1.5;font-size:14px;letter-spacing:0;text-transform:none;color:#142c46;background:white;height:auto;overflow:visible;max-width:none}
+.cy-book th{background:#edf3f6;font-weight:650}
+.cy-book[data-tab="funds"] td,.cy-book[data-tab="model"] td{white-space:nowrap;text-align:right}
+.cy-book[data-tab="funds"] th,.cy-book[data-tab="model"] th{text-align:right}
+.cy-book tr>:first-child{position:sticky;left:0;text-align:left!important;font-weight:650;z-index:1}
+.cy-book details{border-bottom:1px solid #d7e0e7;padding:13px 0;text-align:left}
+.cy-book summary{display:list-item;cursor:pointer;font-size:17px;text-align:left;color:#163957}
+.cy-book .cy-links a{font-size:14px}
+.cy-book label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.cy-book input,.cy-book select,.cy-book button{background:white;color:#142c46;border:1px solid #95aabd;padding:9px;border-radius:7px;min-height:40px;font:inherit;width:auto;max-width:100%}
+.cy-book button{cursor:pointer}
+.cy-book input{width:145px}
+.cy-book td input{width:80px;text-align:right}
+.cy-book input:invalid{outline:2px solid #ab392e}
+.cy-book :focus-visible{outline:3px solid #108a9a;outline-offset:2px}
+.cy-book .cy-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:760px){.cy-book .cy-grid{grid-template-columns:1fr}.cy-book .cy-stat{padding:12px}.cy-book .cy-tabs{gap:2px 14px}.cy-book .cy-tabs a{font-size:14px}.cy-book .cy-stat strong{font-size:24px}}
+
+
+.cy-book .cy-tabs{gap:3px 16px}
+.cy-book .cy-panel p,.cy-book .cy-controls label{text-align:left}
+.cy-book .cy-panel li{margin-bottom:10px}
+.cy-book[data-tab="review"] td,.cy-book[data-tab="ledger"] td{overflow-wrap:normal;min-width:85px}
+.cy-book .cy-scroll:focus-visible{outline-offset:-2px}
+.cy-book .cy-panel .cy-grid{margin:16px 0}
+.cy-book td a{display:inline}
+.cy-book .cy-controls select{height:42px}
+.cy-book details .cy-scroll{max-width:100%}
+.cy-book .cy-allocation h2{margin-bottom:6px}
+.cy-book .cy-allocation .cy-scroll table[aria-label]{min-width:660px;width:100%;font-variant-numeric:tabular-nums}
+.cy-book .cy-allocation table[aria-label] :is(td,th){padding:9px 12px;vertical-align:middle;text-align:right;white-space:nowrap}
+.cy-book .cy-allocation table[aria-label] th:first-child{text-align:left}
+.cy-book .cy-allocation table[aria-label] thead th{color:#16334b;background:#edf3f6}
+.cy-book .cy-allocation table[aria-label] thead th:nth-child(3){color:#075f57;background:#e4f3ee}
+.cy-book .cy-allocation table[aria-label] small{display:block;font-size:12px;color:#496079}
+.cy-book .cy-allocation table[aria-label] tbody th{background:white}
+.cy-book .cy-allocation table[aria-label] tfoot :is(th,td){background:#edf3f6;border-top:2px solid #93a9b9}
+.cy-book .cy-slice{display:flex;align-items:baseline;justify-content:space-between;gap:10px;position:relative;padding:0 0 5px;min-width:125px;background:linear-gradient(#eef2f5,#eef2f5) bottom/100% 3px no-repeat}
+.cy-book .cy-slice b{color:#284f78}
+.cy-book .cy-slice i{position:absolute;left:0;bottom:0;height:3px;background:#537499}
+.cy-book .cy-slice.forward b{color:#086b64}
+.cy-book .cy-slice.forward i{background:#08796e}
+.cy-book .cy-slice.screen b{color:#795326}
+.cy-book .cy-slice.screen i{background:#ab7944}
+.cy-book .cy-allocation .cy-small{color:#496079;font-size:14px;margin:14px 0 0}
+@media(max-width:760px){.cy-book .cy-allocation table[aria-label] :is(td,th){padding:7px 6px}.cy-book .cy-allocation .cy-scroll table[aria-label]{min-width:488px}.cy-book .cy-slice{display:grid;gap:0;min-width:76px}}
+
+</style>
+      <div class="cy-kicker">SECTOR RESEARCH &nbsp; · &nbsp; ${date}</div>
+      <h1>Cybersecurity</h1><p class="cy-sub">Who captures the spending on AI defense and post-quantum migration?</p>
+      <div class="cy-tabs" role="navigation" aria-label="Cybersecurity research">${Object.entries(tabs).map(([key,label])=>`<a href="${url}&tab=${key}" ${tab===key?'aria-current="page"':''}>${label}</a>`).join('')}</div>
+      ${content[tab]()}</article>`;
+  }
+  function tickerValue({cy,ticker}){
+    if(!ticker)return state[cy];
+    if(['dg','dm','eff'].includes(cy))return operatingInputs(ticker)[{dg:0,dm:1,eff:2}[cy]];
+    return state.edits[ticker]?.[cy]??inputs[ticker][{g:4,m:5,pe:6}[cy]];
+  }
+  document.addEventListener('change',event=>{
+    const input=event.target.closest('.cy-book [data-cy]');
+    if(!input)return;
+    const probability=input.dataset.cy;
+    const other=probability==='bear'?state.bull:state.bear;
+    const invalidPair=['bear','bull'].includes(probability)&&Number(input.value)+other>100;
+    input.setCustomValidity(invalidPair?'Bear and bull probabilities must sum to 100% or less.':'');
+    if(!input.reportValidity()){
+      input.setCustomValidity('');
+      input.value=tickerValue(input.dataset);
+      return;
+    }
+    const {cy,ticker}=input.dataset;
+    const previous=tickerValue({cy,ticker});
+    if(ticker)(state.edits[ticker]??={})[cy]=Number(input.value);
+    else state[cy]=cy==='scenario'?input.value:Number(input.value);
+    const book=input.closest('.cy-book');
+    const rows=calculate();
+    if(!rows.some(r=>r.forward>0)){
+      if(ticker)state.edits[ticker][cy]=previous;
+      else state[cy]=previous;
+      input.value=previous;
+      input.setCustomValidity('At least one company needs positive DCF equity to form a portfolio.');
+      input.reportValidity();
+      input.setCustomValidity('');
+      return;
+    }
+    const allocation=book.querySelector('[data-cy-allocation]');
+    if(allocation)allocation.innerHTML=allocationView(rows);
+    book.querySelector('[data-cy-output]').innerHTML=(book.dataset.tab==='model'?valuationResults:fundResults)(rows);
+  });
+  document.addEventListener('click',event=>{
+    const button=event.target.closest('.cy-book [data-cy-reset]');
+    if(!button)return;
+    state=defaults();
+    button.closest('.cy-book').outerHTML=render();
+  });
+  return {render};
+})();
+function showStudy(){
+  const main=document.getElementById('study');
+  main.innerHTML=cyberResearch.render();
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',showStudy);
+showStudy();
+</script>
+</body></html>
